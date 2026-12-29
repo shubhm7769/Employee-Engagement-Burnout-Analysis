@@ -1,0 +1,1001 @@
+Employee_ID,Age,Gender,Department,Job_Role,Salary,Years_At_Company,Work_Hours,Overtime_Hours,Job_Satisfaction,Work_Life_Balance,Engagement_Score,Stress_Level,Burnout_Score,Absenteeism_Days,Training_Hours,Manager_Support,Career_Growth,Attrition
+EMP-0001,27,Female,Customer Support,Escalation Engineer,111600,1.9,56.5,19.3,3.36,1.05,55.9,9.7,87.1,5,32,3.11,4.32,No
+EMP-0002,43,Male,Cloud & Infrastructure,SRE,135900,4.6,40.7,2.4,3.74,3.89,78.7,7.1,36.6,2,25,2.92,3.04,No
+EMP-0003,26,Female,Product Management,Product Manager,169900,5.0,40.6,0.5,4.32,4.04,77.6,3.4,16.9,2,20,4.19,2.7,No
+EMP-0004,33,Female,Customer Support,Technical Account Manager,130900,4.2,44.1,5.7,3.83,4.18,75.1,3.7,35.1,3,58,3.53,4.49,No
+EMP-0005,31,Male,Engineering,Software Engineer,115500,2.4,32.0,0.0,4.89,4.72,89.4,1.0,0.0,4,43,4.26,3.76,No
+EMP-0006,37,Female,People & HR,Talent Specialist,95200,2.5,43.5,6.9,2.73,3.27,79.8,4.5,34.9,2,23,4.63,2.44,No
+EMP-0007,30,Male,Customer Support,Support Engineer,150100,4.2,55.7,17.0,2.77,3.49,45.0,7.1,84.7,5,30,3.71,2.17,No
+EMP-0008,33,Female,Product Management,Senior Product Manager,203700,4.1,45.4,6.4,4.9,4.29,88.2,5.5,21.0,4,34,2.97,4.27,No
+EMP-0009,34,Male,Engineering,Senior Software Engineer,144700,2.7,41.6,2.4,5.0,5.0,89.9,1.2,6.5,5,46,4.26,3.26,No
+EMP-0010,29,Male,Cloud & Infrastructure,Platform Engineer,162100,5.3,43.6,7.2,3.63,3.95,69.8,6.1,33.3,3,77,3.76,1.89,No
+EMP-0011,39,Male,Security Research,Threat Researcher,147800,1.4,44.6,2.8,2.87,4.21,73.6,2.8,16.7,2,42,5.0,1.68,No
+EMP-0012,37,Male,Finance & Operations,Operations Manager,146000,3.9,33.5,3.7,3.2,4.84,69.6,3.1,25.3,2,35,3.73,2.27,No
+EMP-0013,35,Male,Sales & GTM,Regional Sales Manager,234300,14.0,50.9,11.2,2.9,2.7,69.5,6.6,49.6,5,24,3.92,2.0,Yes
+EMP-0014,32,Non-Binary,Product Management,Senior Product Manager,197400,11.0,44.0,2.2,3.14,4.08,59.3,6.8,52.8,2,10,3.65,1.35,No
+EMP-0015,42,Female,Cloud & Infrastructure,Platform Engineer,140700,5.1,39.2,0.0,2.79,4.21,76.4,4.0,49.0,2,48,3.28,2.28,No
+EMP-0016,34,Female,Engineering,Software Engineer,126300,3.0,42.4,0.2,2.69,3.03,56.5,7.5,64.8,3,48,3.16,2.44,Yes
+EMP-0017,33,Male,Sales & GTM,Account Executive,139500,11.3,45.9,7.6,4.42,3.65,55.3,6.6,60.0,2,31,3.58,2.74,No
+EMP-0018,36,Male,Engineering,DevOps Engineer,142800,10.1,48.8,7.6,3.83,3.1,84.6,8.1,42.9,0,68,3.82,4.66,No
+EMP-0019,49,Female,Product Management,Product Manager,205400,11.5,47.7,8.6,4.04,3.4,80.1,5.3,40.8,2,40,4.39,2.91,No
+EMP-0020,25,Male,Sales & GTM,Account Executive,129800,4.0,46.8,9.3,2.76,3.67,61.5,6.6,61.6,3,53,3.59,3.1,No
+EMP-0021,42,Male,Customer Support,Technical Account Manager,106200,2.3,52.9,12.4,1.92,3.59,47.4,9.3,87.1,9,48,2.92,3.7,Yes
+EMP-0022,22,Male,Security Research,Threat Researcher,144200,1.0,46.2,6.3,2.23,2.87,30.6,7.5,84.5,7,37,3.05,3.04,Yes
+EMP-0023,37,Prefer not to say,People & HR,Talent Specialist,105200,3.3,44.3,2.7,2.13,3.39,35.0,5.5,64.3,4,28,2.37,3.6,No
+EMP-0024,48,Male,Finance & Operations,Financial Analyst,117600,6.7,50.5,10.4,3.82,2.86,91.0,5.4,57.9,3,40,4.88,3.48,No
+EMP-0025,40,Male,Customer Support,Technical Account Manager,151500,1.1,47.7,12.7,3.21,2.4,49.3,7.2,99.1,8,55,2.86,3.36,Yes
+EMP-0026,37,Female,Engineering,Software Engineer,149800,3.0,50.8,12.7,3.05,2.68,79.4,8.6,71.1,1,42,4.2,5.0,No
+EMP-0027,31,Non-Binary,Cloud & Infrastructure,Platform Engineer,194900,8.4,51.8,11.9,3.41,2.8,52.2,9.2,68.5,8,52,3.6,4.0,No
+EMP-0028,36,Female,Engineering,DevOps Engineer,167500,7.0,48.9,8.5,4.42,3.74,63.3,5.1,44.1,5,19,3.63,2.28,No
+EMP-0029,33,Male,Engineering,Senior Software Engineer,205600,3.3,48.2,8.7,5.0,3.5,89.4,5.0,31.3,3,55,3.28,3.58,No
+EMP-0030,29,Male,Customer Support,Technical Account Manager,124400,4.6,38.3,0.8,3.81,3.44,67.5,3.2,33.2,2,43,2.65,2.55,No
+EMP-0031,33,Male,Customer Support,Escalation Engineer,147800,2.8,45.8,5.7,3.28,4.33,73.3,6.9,32.5,15,24,2.49,3.64,No
+EMP-0032,37,Male,People & HR,Talent Specialist,112700,8.4,52.6,14.1,4.16,3.77,77.0,4.6,36.2,3,31,4.96,1.99,No
+EMP-0033,29,Male,Security Research,Vulnerability Engineer,164300,8.0,51.6,10.6,3.53,2.33,59.3,8.7,69.1,8,51,3.43,2.24,Yes
+EMP-0034,29,Male,Security Research,Security Analyst,129500,2.4,50.8,9.8,2.53,4.16,56.6,6.9,65.4,7,23,4.29,3.55,No
+EMP-0035,24,Male,Cloud & Infrastructure,Platform Engineer,157200,3.0,44.2,5.4,5.0,4.25,76.9,3.8,38.4,2,29,4.54,4.13,No
+EMP-0036,39,Male,Engineering,DevOps Engineer,154700,1.4,47.5,6.1,2.85,3.28,77.0,8.2,52.0,4,42,3.03,3.69,Yes
+EMP-0037,40,Female,Engineering,Senior Software Engineer,169600,5.2,45.4,7.2,3.92,3.91,88.6,3.1,56.5,4,79,3.73,4.0,No
+EMP-0038,37,Male,Cloud & Infrastructure,Platform Engineer,153900,6.3,42.7,3.3,3.31,3.94,58.1,7.1,51.1,3,32,3.4,3.57,Yes
+EMP-0039,43,Male,Engineering,Staff Engineer,254000,5.5,44.9,2.4,3.93,4.0,58.5,5.5,44.8,3,50,2.39,3.4,No
+EMP-0040,36,Female,Customer Support,Escalation Engineer,150900,5.9,38.7,0.8,3.42,4.43,72.0,1.0,0.0,1,43,3.16,2.81,No
+EMP-0041,39,Female,Cloud & Infrastructure,Cloud Architect,211200,4.0,42.4,0.1,3.86,4.01,81.9,6.4,32.0,1,35,3.86,3.97,No
+EMP-0042,38,Male,Product Management,Product Manager,159200,4.0,41.5,3.3,3.65,2.48,66.1,6.5,65.5,3,48,2.98,4.15,No
+EMP-0043,35,Male,Customer Support,Escalation Engineer,146000,3.9,41.8,2.0,3.93,4.38,77.9,3.9,32.7,1,34,3.04,3.19,Yes
+EMP-0044,31,Male,Security Research,Vulnerability Engineer,138900,2.9,45.8,9.5,3.62,3.1,67.2,5.0,51.2,11,35,3.18,3.15,No
+EMP-0045,54,Female,Product Management,Senior Product Manager,204600,3.2,40.6,3.0,5.0,5.0,96.7,1.0,8.6,3,22,5.0,4.65,No
+EMP-0046,32,Female,Product Management,Senior Product Manager,191800,6.1,43.7,2.5,3.39,3.9,85.9,8.5,43.0,12,41,1.85,3.23,No
+EMP-0047,30,Female,Security Research,Vulnerability Engineer,185300,9.0,42.6,0.0,4.82,3.97,79.9,2.9,19.3,2,56,3.76,3.26,No
+EMP-0048,39,Male,Security Research,Security Analyst,113100,2.0,57.8,17.1,3.75,2.88,79.3,7.0,83.7,2,44,3.11,3.68,Yes
+EMP-0049,38,Male,Customer Support,Escalation Engineer,138400,4.0,56.5,15.0,2.87,2.4,66.2,9.3,94.5,4,58,2.77,3.16,Yes
+EMP-0050,24,Female,Engineering,DevOps Engineer,175700,1.7,35.4,3.7,4.59,4.31,83.3,1.6,18.5,4,47,3.14,2.53,No
+EMP-0051,45,Male,Engineering,Staff Engineer,210500,3.0,60.1,20.7,3.84,1.9,46.4,8.1,95.5,8,42,3.94,3.58,Yes
+EMP-0052,35,Female,Engineering,Senior Software Engineer,179300,3.4,44.5,6.7,5.0,5.0,86.8,6.0,20.6,6,31,3.99,3.22,No
+EMP-0053,26,Female,Product Management,Senior Product Manager,201000,4.9,45.7,5.8,4.75,3.15,81.4,6.1,34.0,2,42,3.56,4.87,No
+EMP-0054,45,Female,Customer Support,Technical Account Manager,157600,4.8,46.2,6.5,3.98,3.52,75.1,5.0,61.6,6,21,4.24,3.94,No
+EMP-0055,41,Female,Customer Support,Technical Account Manager,133800,4.3,43.3,3.8,3.07,3.23,57.6,5.0,48.3,3,34,4.39,2.73,No
+EMP-0056,25,Male,Product Management,Product Manager,142900,4.0,42.8,5.3,4.18,4.54,90.2,3.5,24.1,5,47,4.1,3.89,No
+EMP-0057,50,Male,Cloud & Infrastructure,Platform Engineer,139300,2.2,47.4,8.5,2.97,2.83,71.3,6.4,59.0,5,70,2.9,3.52,No
+EMP-0058,41,Female,Sales & GTM,Account Executive,150100,4.9,49.6,8.4,4.12,2.97,91.3,5.5,38.6,3,55,3.75,4.4,No
+EMP-0059,35,Male,Engineering,Staff Engineer,257800,7.1,47.6,11.0,3.31,2.95,61.9,5.5,56.8,5,25,3.8,2.77,No
+EMP-0060,49,Male,Engineering,Software Engineer,106900,2.2,46.5,6.6,4.02,3.4,60.1,5.0,47.9,8,19,2.68,3.42,Yes
+EMP-0061,37,Non-Binary,Customer Support,Technical Account Manager,127300,0.9,47.7,7.5,1.8,2.16,50.7,6.2,68.4,4,37,1.98,3.16,No
+EMP-0062,35,Male,Cloud & Infrastructure,Cloud Architect,240000,8.4,42.6,0.0,1.8,2.1,66.2,7.2,52.7,6,54,1.64,3.25,No
+EMP-0063,30,Female,Sales & GTM,Account Executive,144100,1.7,48.5,10.2,2.99,3.53,59.7,7.6,65.0,8,34,3.39,2.47,Yes
+EMP-0064,40,Male,Customer Support,Escalation Engineer,138500,2.9,42.2,3.0,3.12,2.52,75.3,4.0,35.9,4,52,3.57,3.76,No
+EMP-0065,39,Female,Sales & GTM,Account Executive,182300,7.0,63.7,24.5,1.79,1.78,43.7,9.5,89.8,11,40,2.33,3.6,Yes
+EMP-0066,36,Prefer not to say,Sales & GTM,Regional Sales Manager,204200,2.1,46.3,6.2,4.23,4.88,76.4,4.6,45.7,9,58,4.22,4.38,No
+EMP-0067,29,Female,Sales & GTM,Account Executive,192400,8.0,40.3,0.0,3.16,4.19,68.3,7.1,70.2,5,15,3.46,3.2,Yes
+EMP-0068,37,Male,Security Research,Security Analyst,113000,2.6,47.4,7.4,4.1,4.62,73.9,3.7,51.6,2,65,4.48,2.89,No
+EMP-0069,35,Female,Engineering,Software Engineer,142100,2.3,39.4,1.4,3.81,4.33,81.0,3.4,34.0,2,27,3.69,3.94,No
+EMP-0070,25,Male,Cloud & Infrastructure,Platform Engineer,120800,1.7,49.3,11.0,2.63,4.03,59.5,6.8,58.3,6,50,2.45,2.55,No
+EMP-0071,23,Male,Engineering,Senior Software Engineer,189500,2.0,47.6,7.8,3.88,3.15,79.3,5.8,47.8,0,42,3.76,4.2,No
+EMP-0072,40,Male,Cloud & Infrastructure,Platform Engineer,131200,6.4,43.0,5.2,4.3,2.26,84.7,4.8,48.1,2,44,3.93,4.19,No
+EMP-0073,22,Male,Product Management,Product Manager,126700,1.0,38.8,0.5,4.7,4.2,74.8,5.3,28.7,2,43,2.94,4.36,No
+EMP-0074,37,Non-Binary,Engineering,Staff Engineer,244400,8.4,39.6,0.0,4.11,5.0,60.9,4.4,45.4,2,47,2.15,3.53,No
+EMP-0075,32,Male,Engineering,Staff Engineer,257500,4.4,39.8,0.9,4.27,4.68,80.6,4.8,6.2,3,46,3.46,2.82,No
+EMP-0076,46,Female,Security Research,Vulnerability Engineer,207000,4.7,53.8,12.1,2.63,2.15,53.5,9.2,78.1,7,59,2.48,3.35,No
+EMP-0077,31,Male,Security Research,Security Analyst,137000,2.3,42.2,3.2,4.33,4.44,75.0,5.5,42.5,1,65,4.28,3.58,No
+EMP-0078,41,Male,Customer Support,Support Engineer,127600,9.2,53.7,11.7,2.89,3.37,59.6,9.9,66.4,1,44,2.97,2.69,No
+EMP-0079,32,Male,Sales & GTM,Regional Sales Manager,213600,7.1,50.5,9.4,4.89,3.38,95.8,8.2,49.9,3,74,4.8,4.4,No
+EMP-0080,36,Female,Product Management,Senior Product Manager,187700,7.0,43.1,0.3,2.17,5.0,63.2,7.7,61.1,1,45,1.6,3.74,No
+EMP-0081,42,Female,Customer Support,Technical Account Manager,145700,3.8,35.8,0.3,3.3,4.07,76.4,5.6,56.5,5,55,3.43,2.46,No
+EMP-0082,32,Male,Cloud & Infrastructure,Cloud Architect,205800,1.5,42.0,5.3,5.0,4.9,85.5,3.0,4.1,3,56,4.57,4.91,No
+EMP-0083,44,Male,Product Management,Product Manager,191900,4.9,39.8,0.4,3.79,4.67,63.1,4.9,18.3,1,33,2.65,3.34,No
+EMP-0084,27,Male,Engineering,Software Engineer,154300,6.0,46.6,8.3,2.34,2.89,53.1,7.2,53.2,2,39,3.24,2.29,No
+EMP-0085,38,Prefer not to say,Engineering,Software Engineer,162600,6.2,48.6,13.2,1.75,2.64,49.6,10.0,67.9,2,46,3.03,2.52,Yes
+EMP-0086,43,Male,Engineering,Software Engineer,149900,5.7,45.5,6.8,4.52,4.17,81.5,4.0,18.9,2,47,2.79,4.56,No
+EMP-0087,41,Male,Customer Support,Escalation Engineer,120100,5.5,42.3,1.6,3.59,4.2,74.6,5.3,25.9,7,56,3.52,4.86,No
+EMP-0088,51,Male,Cloud & Infrastructure,SRE,188800,2.5,45.2,4.7,2.61,3.68,55.8,4.7,62.0,3,60,2.26,4.14,No
+EMP-0089,29,Male,Engineering,Software Engineer,149900,2.6,50.2,10.8,3.65,1.85,74.2,8.1,66.6,6,47,3.28,4.41,No
+EMP-0090,24,Male,Cloud & Infrastructure,SRE,128300,1.7,43.2,2.7,4.55,4.52,72.8,3.9,26.5,2,0,3.8,4.32,No
+EMP-0091,27,Female,Engineering,DevOps Engineer,160000,6.0,42.8,2.5,3.74,4.15,97.7,5.2,27.3,2,71,3.19,3.74,No
+EMP-0092,41,Male,Customer Support,Support Engineer,148900,13.8,55.2,17.5,2.22,2.09,49.2,7.2,87.5,3,37,2.46,3.38,Yes
+EMP-0093,40,Female,Cloud & Infrastructure,Cloud Architect,310000,19.0,42.2,4.5,4.47,4.39,87.7,5.4,55.6,6,29,4.24,3.47,No
+EMP-0094,36,Female,Security Research,Vulnerability Engineer,183200,5.1,44.6,2.4,4.8,3.71,81.4,5.1,23.1,15,27,3.95,3.9,No
+EMP-0095,26,Male,Security Research,Vulnerability Engineer,188200,5.0,42.7,1.9,2.19,3.37,54.8,5.5,70.6,15,33,2.44,2.6,No
+EMP-0096,42,Male,Sales & GTM,Regional Sales Manager,237200,3.9,40.3,0.1,2.52,3.83,58.6,7.4,58.8,3,35,2.23,3.89,No
+EMP-0097,25,Female,Security Research,Threat Researcher,168500,4.0,38.8,1.6,3.52,3.76,80.3,4.0,37.0,3,36,2.52,4.53,No
+EMP-0098,45,Male,Engineering,Software Engineer,125500,2.1,46.0,8.5,3.85,5.0,71.0,5.5,44.2,1,29,3.84,3.07,No
+EMP-0099,59,Male,Engineering,DevOps Engineer,168800,3.9,50.7,15.9,3.05,3.46,75.7,7.3,70.5,6,48,3.61,2.97,Yes
+EMP-0100,39,Female,People & HR,HR Business Partner,134000,2.3,40.6,0.4,4.5,3.74,66.2,3.5,45.8,7,76,4.17,3.67,No
+EMP-0101,40,Female,Finance & Operations,Financial Analyst,131900,3.5,44.4,4.3,4.07,5.0,78.4,7.3,50.3,7,52,3.19,2.68,No
+EMP-0102,31,Female,Customer Support,Technical Account Manager,149000,2.5,50.6,12.2,2.64,2.43,50.0,8.0,81.1,6,53,2.53,2.09,Yes
+EMP-0103,22,Male,Security Research,Vulnerability Engineer,163700,1.0,44.9,4.3,4.64,3.94,77.6,4.1,25.1,1,40,4.11,4.26,No
+EMP-0104,31,Male,People & HR,Talent Specialist,121400,6.7,39.7,0.4,3.68,4.86,86.1,5.7,45.5,1,41,3.02,2.84,No
+EMP-0105,27,Female,Customer Support,Escalation Engineer,140000,5.4,46.3,6.2,3.18,2.16,85.1,6.0,44.9,4,48,3.47,3.27,No
+EMP-0106,24,Male,Customer Support,Support Engineer,126100,2.6,47.4,3.5,2.23,3.12,32.9,4.0,49.5,2,28,2.0,2.71,No
+EMP-0107,50,Female,Cloud & Infrastructure,Cloud Architect,173000,1.6,42.3,3.1,3.29,3.45,66.1,3.9,72.2,8,40,2.88,4.37,No
+EMP-0108,38,Female,Security Research,Security Analyst,193800,6.8,39.3,0.3,3.97,4.68,93.8,1.6,0.0,2,59,4.19,3.98,No
+EMP-0109,39,Prefer not to say,Engineering,Software Engineer,157900,4.4,36.2,2.8,3.95,4.42,77.8,1.3,23.5,10,58,2.77,3.04,No
+EMP-0110,33,Female,Finance & Operations,Financial Analyst,121100,0.9,40.8,1.4,4.05,4.31,90.9,2.7,24.3,2,37,4.16,2.21,No
+EMP-0111,34,Female,Cloud & Infrastructure,Cloud Architect,185400,4.8,48.4,6.9,1.79,2.81,57.0,6.9,67.0,7,21,1.38,2.94,Yes
+EMP-0112,43,Male,Engineering,Staff Engineer,251900,5.5,49.2,9.4,3.66,3.84,70.1,8.0,58.2,7,39,2.9,3.75,No
+EMP-0113,35,Male,Security Research,Threat Researcher,144100,1.2,41.1,0.0,3.21,4.4,90.4,5.0,36.8,9,19,3.18,3.42,No
+EMP-0114,40,Non-Binary,Sales & GTM,Account Executive,175700,6.2,48.7,7.2,3.3,3.71,82.6,6.5,44.5,1,43,4.81,3.34,Yes
+EMP-0115,34,Prefer not to say,Engineering,Senior Software Engineer,158900,1.4,42.5,4.2,3.2,3.78,61.2,3.8,42.8,1,46,2.38,3.44,No
+EMP-0116,33,Female,Product Management,Senior Product Manager,167500,2.4,47.3,7.5,3.46,4.88,69.9,6.1,37.2,2,40,3.98,3.92,No
+EMP-0117,24,Female,Customer Support,Technical Account Manager,137300,1.4,45.9,8.1,3.9,3.81,80.7,7.6,75.7,5,45,4.21,3.21,No
+EMP-0118,22,Male,Customer Support,Escalation Engineer,146900,1.0,55.7,13.0,2.55,2.03,47.1,9.3,80.1,8,50,2.7,3.65,Yes
+EMP-0119,33,Female,Cloud & Infrastructure,SRE,148600,1.6,41.2,1.4,3.54,2.69,59.7,5.5,52.8,2,41,3.04,2.38,No
+EMP-0120,36,Male,Sales & GTM,Sales Engineer,195700,8.4,43.7,3.5,3.94,2.86,79.6,3.6,28.8,1,31,3.45,5.0,No
+EMP-0121,25,Male,Sales & GTM,Account Executive,142600,3.7,35.2,2.2,2.78,3.68,58.4,6.2,62.5,5,36,2.07,3.0,Yes
+EMP-0122,35,Female,Sales & GTM,Sales Engineer,150900,3.1,41.9,3.6,4.44,3.81,70.2,7.5,57.7,2,49,2.94,3.43,No
+EMP-0123,36,Male,Engineering,Software Engineer,158100,9.0,46.6,8.3,2.85,3.28,55.8,6.0,56.0,6,69,4.46,3.69,Yes
+EMP-0124,22,Female,Cloud & Infrastructure,SRE,132400,1.0,43.3,6.5,4.61,4.1,93.1,4.0,20.4,6,35,3.8,2.89,No
+EMP-0125,28,Male,Engineering,DevOps Engineer,170600,3.3,39.4,0.0,4.9,3.9,80.1,3.6,16.5,3,50,3.24,3.26,No
+EMP-0126,39,Male,Cloud & Infrastructure,Cloud Architect,221600,5.3,49.8,12.7,3.85,2.34,83.7,6.7,81.9,5,55,3.46,3.25,No
+EMP-0127,39,Male,Security Research,Vulnerability Engineer,222800,2.8,46.0,4.8,3.74,4.19,76.2,4.6,27.1,2,34,3.82,2.45,No
+EMP-0128,26,Male,Engineering,Staff Engineer,230800,4.1,45.4,4.2,5.0,4.86,96.9,5.3,37.2,6,62,4.03,3.64,No
+EMP-0129,37,Male,Engineering,Staff Engineer,187600,1.9,47.4,9.3,2.52,2.41,59.4,7.1,56.3,5,53,2.9,1.8,No
+EMP-0130,44,Prefer not to say,Sales & GTM,Regional Sales Manager,217400,5.9,49.9,7.9,3.86,3.7,90.9,7.4,62.2,1,71,4.63,4.79,No
+EMP-0131,42,Prefer not to say,Engineering,Senior Software Engineer,227500,9.2,49.6,11.2,3.43,1.96,78.4,7.4,56.1,3,52,4.49,3.88,No
+EMP-0132,35,Male,Finance & Operations,FP&A Analyst,121700,8.2,41.0,1.8,3.69,3.24,82.8,2.6,16.6,1,82,4.04,3.77,No
+EMP-0133,32,Female,Sales & GTM,Sales Engineer,165500,4.5,48.1,10.5,2.08,2.6,58.8,6.5,59.4,6,24,2.61,1.72,Yes
+EMP-0134,30,Male,Security Research,Security Analyst,116600,0.8,54.6,15.1,3.36,3.12,82.2,7.5,63.7,8,72,2.46,2.55,No
+EMP-0135,39,Prefer not to say,Sales & GTM,Sales Engineer,139700,2.7,49.4,10.1,2.84,2.5,60.3,6.9,69.7,4,60,3.05,4.47,Yes
+EMP-0136,37,Female,Engineering,DevOps Engineer,133200,4.1,45.5,7.0,3.45,2.99,79.1,8.4,63.5,5,71,3.43,5.0,No
+EMP-0137,41,Male,People & HR,Talent Specialist,82700,1.4,46.4,5.9,1.89,3.26,54.0,8.4,58.2,3,41,1.99,4.3,Yes
+EMP-0138,37,Male,Cloud & Infrastructure,Cloud Architect,198600,1.2,41.0,0.4,4.29,4.34,87.1,5.0,30.1,1,59,3.78,4.16,No
+EMP-0139,42,Female,Product Management,Product Manager,194300,10.8,38.5,1.4,3.73,4.04,83.3,3.4,12.4,0,66,4.5,3.62,No
+EMP-0140,36,Male,Engineering,Software Engineer,153300,7.5,48.6,9.2,3.27,4.79,46.9,3.5,42.0,2,20,3.87,2.47,No
+EMP-0141,42,Female,Cloud & Infrastructure,Cloud Architect,213900,6.2,50.3,10.2,3.31,2.74,60.8,7.5,75.3,2,43,2.79,4.12,No
+EMP-0142,43,Male,Cloud & Infrastructure,Cloud Architect,225500,7.0,44.4,4.9,4.16,3.66,78.3,4.3,38.8,1,2,2.68,2.26,Yes
+EMP-0143,29,Male,Finance & Operations,FP&A Analyst,112500,1.7,48.8,12.1,3.0,2.87,50.4,8.6,73.4,10,33,3.72,2.18,Yes
+EMP-0144,22,Male,Sales & GTM,Regional Sales Manager,200300,1.0,40.2,0.0,4.38,4.57,81.3,1.6,35.6,2,23,3.2,2.13,No
+EMP-0145,48,Male,Cloud & Infrastructure,Cloud Architect,212300,5.1,50.2,10.0,3.94,4.07,77.6,6.7,48.8,2,42,3.74,4.11,No
+EMP-0146,38,Female,Security Research,Vulnerability Engineer,158200,5.4,50.2,7.9,3.79,4.51,74.7,4.6,26.6,1,88,3.84,3.2,No
+EMP-0147,22,Male,Security Research,Vulnerability Engineer,151900,1.0,48.7,9.2,4.05,2.9,82.6,6.4,58.3,3,69,4.26,3.34,No
+EMP-0148,30,Male,Sales & GTM,Sales Engineer,173000,4.9,38.0,1.7,3.35,4.9,75.0,4.9,23.9,2,18,2.37,3.24,No
+EMP-0149,42,Male,Cloud & Infrastructure,Cloud Architect,211400,4.1,50.5,12.5,3.67,3.38,68.0,8.4,63.0,6,45,3.55,2.26,No
+EMP-0150,33,Male,Engineering,Software Engineer,162100,8.0,34.1,0.8,4.68,5.0,89.7,3.3,14.3,5,51,3.07,2.62,No
+EMP-0151,31,Female,Product Management,Senior Product Manager,219400,5.4,32.0,2.2,3.33,4.25,71.2,4.7,28.4,0,33,3.32,2.7,No
+EMP-0152,47,Male,Finance & Operations,FP&A Analyst,157400,11.6,44.8,6.6,3.29,3.7,52.9,3.6,33.2,4,37,4.2,1.9,No
+EMP-0153,27,Female,Engineering,Senior Software Engineer,187200,3.3,50.4,12.9,3.34,3.8,61.8,6.8,66.5,4,43,4.2,2.81,No
+EMP-0154,29,Female,Sales & GTM,Regional Sales Manager,164800,1.8,38.5,2.3,3.17,5.0,51.3,4.7,42.7,3,15,4.52,2.3,Yes
+EMP-0155,37,Male,Engineering,DevOps Engineer,154400,11.5,47.6,10.9,3.58,4.44,75.9,6.2,59.7,14,27,3.74,3.65,Yes
+EMP-0156,39,Female,Customer Support,Escalation Engineer,147200,5.6,44.1,4.4,4.64,3.9,88.2,4.5,38.7,0,47,3.22,3.83,No
+EMP-0157,40,Female,Security Research,Threat Researcher,180100,4.1,44.8,3.1,2.73,3.68,68.8,4.9,40.8,6,37,3.12,2.11,No
+EMP-0158,43,Female,Sales & GTM,Sales Engineer,176800,2.2,48.5,10.2,2.92,1.06,60.3,9.6,59.9,7,29,1.86,2.99,Yes
+EMP-0159,37,Male,Customer Support,Technical Account Manager,141000,3.3,47.8,9.7,3.75,2.37,88.3,5.0,53.2,2,37,4.45,4.88,No
+EMP-0160,40,Male,Customer Support,Escalation Engineer,137700,3.2,43.2,6.5,4.61,3.38,63.9,4.3,13.0,0,36,3.04,2.39,No
+EMP-0161,33,Female,Engineering,Senior Software Engineer,172700,1.7,41.7,4.5,3.33,3.27,74.3,5.6,23.6,3,57,3.81,3.63,No
+EMP-0162,36,Male,Finance & Operations,Operations Manager,124500,0.6,36.6,3.9,4.28,4.98,69.6,2.3,16.7,0,40,4.04,3.34,No
+EMP-0163,36,Male,Engineering,Software Engineer,157100,3.2,39.8,1.7,3.16,3.03,64.0,2.7,39.5,2,72,2.32,4.21,No
+EMP-0164,37,Female,Engineering,Software Engineer,144900,7.1,52.0,13.0,2.13,2.26,65.8,9.9,81.4,6,31,2.59,3.49,Yes
+EMP-0165,42,Female,Sales & GTM,Regional Sales Manager,236900,9.7,43.6,1.8,5.0,3.94,94.9,2.7,35.8,4,42,4.64,2.8,No
+EMP-0166,40,Male,Security Research,Security Analyst,142300,8.2,49.3,10.4,3.92,4.05,77.4,6.0,54.0,4,36,3.58,3.26,No
+EMP-0167,36,Male,Product Management,Senior Product Manager,218800,8.5,46.2,5.9,4.24,3.03,71.6,4.8,41.3,1,51,2.91,3.27,No
+EMP-0168,29,Male,Product Management,Product Manager,141800,1.9,32.0,1.0,3.23,4.7,58.1,2.8,41.2,3,28,3.3,3.17,No
+EMP-0169,36,Male,Security Research,Vulnerability Engineer,185200,5.2,43.8,4.5,4.4,4.16,76.5,3.4,44.5,4,66,4.25,2.09,No
+EMP-0170,35,Female,People & HR,Talent Specialist,115300,6.2,44.7,6.1,3.63,4.54,88.5,5.0,42.2,3,20,4.29,4.34,No
+EMP-0171,37,Female,Security Research,Threat Researcher,185300,6.5,37.3,0.4,3.1,4.72,72.5,4.2,26.2,0,73,2.08,4.18,No
+EMP-0172,54,Male,Sales & GTM,Sales Engineer,186100,4.1,35.6,2.2,4.28,4.62,66.3,4.7,20.4,7,38,4.72,2.33,No
+EMP-0173,31,Female,Security Research,Security Analyst,136300,4.7,36.5,0.0,4.07,3.4,83.5,2.9,8.0,4,49,4.15,2.99,No
+EMP-0174,39,Male,Finance & Operations,Financial Analyst,131500,8.0,47.7,8.6,2.96,3.16,42.0,8.8,67.0,3,61,3.34,3.01,No
+EMP-0175,44,Male,Engineering,Software Engineer,155000,6.1,47.2,9.8,3.54,3.05,71.4,3.9,36.5,0,50,2.36,2.23,No
+EMP-0176,36,Male,Engineering,Staff Engineer,190700,6.8,40.7,4.5,4.71,4.44,75.0,1.6,12.3,2,21,4.27,1.59,No
+EMP-0177,55,Male,Cloud & Infrastructure,SRE,172100,3.1,51.4,13.2,3.69,2.4,51.3,10.0,79.9,6,48,3.76,2.66,No
+EMP-0178,32,Female,People & HR,HR Business Partner,139800,6.6,39.6,3.5,2.76,4.7,72.1,4.4,17.3,2,69,2.26,2.92,No
+EMP-0179,38,Female,Finance & Operations,Financial Analyst,143300,4.7,38.7,0.9,4.49,4.33,83.1,3.7,11.6,9,21,3.27,1.98,No
+EMP-0180,29,Female,Customer Support,Support Engineer,109600,7.5,43.3,3.9,5.0,3.6,92.1,5.2,25.8,4,76,5.0,3.38,No
+EMP-0181,33,Male,Finance & Operations,Financial Analyst,112000,2.5,44.8,6.3,3.4,3.35,92.7,5.8,48.3,4,53,3.48,4.27,No
+EMP-0182,38,Female,Finance & Operations,FP&A Analyst,144800,7.1,43.5,4.1,2.95,5.0,74.7,4.5,31.6,3,38,2.83,3.97,No
+EMP-0183,42,Female,Sales & GTM,Sales Engineer,186300,3.4,45.4,4.7,2.76,3.95,55.2,4.2,40.0,3,26,2.47,3.14,No
+EMP-0184,38,Female,Security Research,Security Analyst,126900,7.1,45.9,5.6,3.4,4.72,76.4,5.8,29.5,5,29,4.84,1.61,No
+EMP-0185,46,Female,Customer Support,Escalation Engineer,135200,5.2,52.9,11.6,4.42,2.23,76.6,8.6,49.5,3,13,4.04,3.88,No
+EMP-0186,35,Male,Customer Support,Support Engineer,106700,4.5,51.6,13.1,3.09,2.61,78.9,9.4,66.9,5,35,4.51,3.38,No
+EMP-0187,33,Female,Security Research,Vulnerability Engineer,200100,3.5,42.2,2.8,3.23,3.56,71.1,7.4,49.3,1,39,3.54,3.62,No
+EMP-0188,58,Prefer not to say,Engineering,Senior Software Engineer,170000,4.2,48.1,8.1,3.88,3.72,86.1,6.0,41.5,4,33,4.44,4.95,No
+EMP-0189,39,Female,Customer Support,Escalation Engineer,136700,3.2,45.0,4.6,2.41,3.41,42.1,4.1,47.3,1,50,2.59,2.52,Yes
+EMP-0190,30,Male,Security Research,Security Analyst,118700,3.5,48.6,10.1,2.83,2.86,51.1,9.4,78.0,9,26,3.47,1.0,No
+EMP-0191,30,Male,Finance & Operations,Financial Analyst,127500,5.9,43.2,5.1,3.6,3.64,68.4,2.9,39.9,1,26,3.71,2.32,No
+EMP-0192,28,Female,Security Research,Threat Researcher,169400,1.0,44.2,2.9,5.0,3.57,79.5,5.2,25.0,1,38,4.51,3.68,No
+EMP-0193,43,Male,Engineering,DevOps Engineer,158400,7.1,47.1,5.5,4.06,3.47,76.3,5.1,23.3,2,47,3.65,3.25,No
+EMP-0194,33,Prefer not to say,Product Management,Product Manager,214700,7.2,41.2,3.4,4.34,4.73,73.8,3.5,42.5,1,37,2.87,2.16,No
+EMP-0195,37,Male,Engineering,Staff Engineer,219500,3.6,43.6,1.9,3.09,2.88,60.5,6.1,53.5,2,24,3.43,2.0,Yes
+EMP-0196,35,Female,Engineering,DevOps Engineer,168000,4.8,44.3,5.8,2.39,3.62,41.5,6.1,46.2,4,42,1.95,2.94,No
+EMP-0197,41,Female,Sales & GTM,Regional Sales Manager,191700,2.1,49.3,12.6,1.95,3.53,37.3,8.3,81.2,6,35,1.36,2.15,Yes
+EMP-0198,29,Male,Finance & Operations,Financial Analyst,126600,5.7,49.3,12.7,2.91,3.07,61.3,5.0,65.3,3,25,4.17,3.71,Yes
+EMP-0199,27,Female,Engineering,Senior Software Engineer,188900,2.3,47.9,9.8,3.78,2.8,64.0,6.4,77.5,5,35,3.06,2.89,Yes
+EMP-0200,37,Male,Security Research,Threat Researcher,144500,0.3,50.3,12.1,3.03,3.58,60.9,5.9,59.9,4,48,3.11,2.7,No
+EMP-0201,40,Male,Customer Support,Escalation Engineer,181200,9.5,52.1,16.5,3.61,2.07,58.1,7.9,84.3,6,47,4.02,2.51,Yes
+EMP-0202,38,Male,People & HR,Talent Specialist,105500,1.9,32.0,0.0,4.59,4.74,87.1,2.0,0.0,2,39,4.68,3.48,No
+EMP-0203,29,Male,Cloud & Infrastructure,Cloud Architect,212600,4.1,46.3,6.1,3.2,2.91,66.3,8.4,61.4,5,52,3.81,3.29,No
+EMP-0204,41,Male,Engineering,DevOps Engineer,157300,5.0,37.8,2.0,3.58,3.38,90.0,3.2,23.4,4,26,5.0,3.43,No
+EMP-0205,29,Female,Engineering,DevOps Engineer,147700,5.9,50.5,10.5,3.99,3.04,77.2,3.6,45.7,5,27,3.8,3.41,No
+EMP-0206,31,Female,Engineering,Software Engineer,136400,4.4,44.2,6.9,3.0,2.81,73.2,7.6,79.5,11,37,3.63,3.19,No
+EMP-0207,28,Male,Engineering,Software Engineer,149500,5.3,49.2,9.7,3.67,3.21,75.8,7.0,59.9,8,61,3.58,2.34,Yes
+EMP-0208,46,Male,Customer Support,Escalation Engineer,155100,3.5,56.2,17.0,2.06,2.84,61.1,8.9,74.4,5,41,2.22,2.61,No
+EMP-0209,41,Female,Engineering,Senior Software Engineer,162800,1.2,53.2,13.3,4.2,4.25,91.2,6.0,33.2,6,35,4.19,2.9,No
+EMP-0210,40,Male,Cloud & Infrastructure,Cloud Architect,291000,4.2,44.6,4.3,4.91,3.33,88.5,4.6,61.8,12,75,1.28,5.0,No
+EMP-0211,46,Male,Customer Support,Technical Account Manager,140100,6.5,41.3,1.0,3.3,4.76,49.4,7.1,51.1,4,31,2.82,2.05,No
+EMP-0212,59,Male,Sales & GTM,Account Executive,170200,2.0,47.9,9.0,3.89,3.58,74.2,6.4,57.1,3,75,3.35,2.88,No
+EMP-0213,22,Male,Engineering,DevOps Engineer,149300,1.0,44.8,4.1,3.99,3.33,84.8,2.9,30.2,2,34,2.7,3.34,No
+EMP-0214,29,Female,Product Management,Product Manager,183800,8.0,42.7,4.9,4.34,2.39,84.2,5.9,53.2,3,24,3.02,2.94,No
+EMP-0215,30,Female,Customer Support,Escalation Engineer,127200,4.0,40.8,2.5,4.7,5.0,85.2,5.3,14.5,6,43,4.88,4.2,No
+EMP-0216,29,Male,Customer Support,Escalation Engineer,158300,4.2,46.7,9.2,3.9,2.82,78.1,6.5,57.5,2,36,4.25,2.98,No
+EMP-0217,27,Female,Engineering,Software Engineer,127900,1.1,36.3,0.0,3.97,5.0,78.2,2.0,4.7,3,27,2.79,3.04,No
+EMP-0218,33,Male,Engineering,DevOps Engineer,126900,1.8,45.8,3.5,3.37,4.02,89.7,3.7,31.3,3,86,2.98,3.97,No
+EMP-0219,26,Male,Finance & Operations,Operations Manager,114200,2.3,32.0,0.6,3.14,3.47,59.4,2.5,25.0,2,54,2.38,4.84,No
+EMP-0220,38,Female,Cloud & Infrastructure,Platform Engineer,131200,6.3,40.8,6.3,4.77,4.29,85.3,6.6,4.0,3,55,3.96,4.48,No
+EMP-0221,36,Female,Security Research,Security Analyst,97600,2.1,36.8,2.8,3.18,5.0,52.1,3.7,26.6,1,33,3.12,3.13,No
+EMP-0222,39,Female,Cloud & Infrastructure,SRE,172300,5.6,40.7,0.4,4.34,4.94,76.8,1.8,9.8,1,32,1.69,3.21,No
+EMP-0223,40,Male,Customer Support,Technical Account Manager,148400,2.5,38.5,1.3,4.0,3.98,97.1,4.7,31.5,1,58,3.4,3.29,No
+EMP-0224,40,Male,People & HR,Talent Specialist,98100,1.2,47.0,8.8,3.98,2.98,73.6,5.6,48.9,3,15,3.87,3.38,No
+EMP-0225,32,Female,Security Research,Threat Researcher,185900,6.8,48.5,6.8,3.41,3.63,66.1,5.2,63.7,7,19,4.15,2.49,No
+EMP-0226,53,Male,Finance & Operations,Operations Manager,135000,3.2,53.9,16.8,2.86,2.37,67.6,6.3,72.4,4,41,3.4,4.07,No
+EMP-0227,37,Male,Engineering,Staff Engineer,214500,6.0,40.6,0.9,4.66,5.0,80.5,2.1,19.9,3,64,3.06,3.43,No
+EMP-0228,22,Male,Sales & GTM,Sales Engineer,152200,1.0,33.9,0.4,4.26,5.0,87.6,4.4,26.7,1,35,5.0,3.21,No
+EMP-0229,27,Non-Binary,Sales & GTM,Account Executive,136500,0.6,44.2,4.8,2.14,2.54,55.1,6.2,68.0,3,42,3.34,2.13,Yes
+EMP-0230,22,Female,Engineering,Staff Engineer,222800,1.0,42.9,5.4,5.0,4.3,75.2,5.2,38.6,6,42,3.99,3.3,No
+EMP-0231,36,Female,Engineering,Staff Engineer,211000,1.7,45.6,4.9,2.62,3.43,52.7,5.9,55.5,2,54,2.92,1.58,No
+EMP-0232,35,Male,Cloud & Infrastructure,Platform Engineer,156700,4.6,49.9,7.6,2.81,3.4,68.5,6.6,62.5,3,13,3.95,2.74,No
+EMP-0233,32,Female,People & HR,Talent Specialist,112600,4.7,33.2,1.1,3.33,4.29,79.5,2.7,1.8,4,51,2.26,2.75,No
+EMP-0234,52,Male,Sales & GTM,Regional Sales Manager,215900,4.3,50.5,7.6,4.48,3.95,82.4,6.1,70.5,0,39,2.94,3.5,No
+EMP-0235,40,Female,Finance & Operations,Financial Analyst,115300,8.5,47.1,7.2,2.1,3.93,58.0,7.2,79.9,7,64,2.44,4.85,Yes
+EMP-0236,41,Female,Product Management,Product Manager,184900,5.5,43.5,6.1,4.02,3.09,73.2,7.5,59.4,4,31,2.89,3.75,No
+EMP-0237,28,Female,Cloud & Infrastructure,Cloud Architect,189600,7.0,38.5,1.6,4.4,4.53,99.8,1.5,0.0,4,48,4.42,4.5,No
+EMP-0238,27,Male,Product Management,Product Manager,161200,3.3,48.4,10.8,3.45,2.73,57.4,6.4,74.7,5,42,2.88,3.82,No
+EMP-0239,36,Female,Engineering,Staff Engineer,240400,1.5,46.5,8.2,3.35,2.37,66.5,7.3,52.5,7,30,3.99,4.24,No
+EMP-0240,37,Female,Engineering,Staff Engineer,196500,2.6,47.3,12.0,5.0,3.41,85.1,8.7,63.7,3,29,4.66,4.88,No
+EMP-0241,22,Male,Product Management,Product Manager,186300,1.0,37.0,0.0,3.88,5.0,62.9,5.6,17.7,4,29,3.38,2.61,No
+EMP-0242,34,Female,Product Management,Senior Product Manager,248700,13.0,48.6,9.9,3.17,2.18,64.3,5.3,79.8,4,39,4.25,2.41,Yes
+EMP-0243,36,Female,Engineering,DevOps Engineer,150500,4.5,42.4,2.3,3.69,4.11,88.6,6.0,23.4,0,32,3.83,3.84,No
+EMP-0244,34,Female,Sales & GTM,Account Executive,202700,8.7,50.2,12.4,3.41,2.94,57.9,7.3,64.7,7,36,3.43,3.19,No
+EMP-0245,29,Female,Sales & GTM,Regional Sales Manager,197200,3.1,44.1,4.6,4.03,4.14,85.3,6.4,17.8,0,12,3.97,3.44,No
+EMP-0246,31,Female,Finance & Operations,FP&A Analyst,121400,2.8,42.3,5.8,4.17,3.54,75.0,5.1,36.2,3,34,5.0,3.03,No
+EMP-0247,34,Male,Sales & GTM,Regional Sales Manager,200300,1.1,50.5,10.2,2.99,1.89,49.3,5.9,58.9,3,55,2.79,2.73,No
+EMP-0248,36,Female,Cloud & Infrastructure,Platform Engineer,168400,13.6,38.5,3.0,2.71,3.06,80.7,5.6,64.6,5,59,2.54,4.52,No
+EMP-0249,40,Male,Security Research,Security Analyst,154100,10.6,56.9,18.5,2.14,2.93,35.2,10.0,85.2,5,35,2.46,2.19,Yes
+EMP-0250,44,Male,Cloud & Infrastructure,Platform Engineer,185700,5.0,41.2,1.7,4.6,3.63,70.5,4.1,41.5,3,48,4.21,3.85,No
+EMP-0251,33,Female,Sales & GTM,Regional Sales Manager,181500,3.6,39.7,1.5,3.96,4.11,85.7,3.5,13.8,1,30,4.29,3.71,No
+EMP-0252,32,Female,Finance & Operations,FP&A Analyst,133100,4.6,38.2,1.0,4.31,5.0,78.1,1.0,9.6,3,60,3.01,1.86,No
+EMP-0253,39,Female,Cloud & Infrastructure,Platform Engineer,137600,1.4,47.8,9.0,2.22,2.34,51.3,8.3,75.0,7,71,1.54,2.52,Yes
+EMP-0254,41,Male,Security Research,Security Analyst,152900,6.0,51.4,11.6,2.7,3.02,72.4,7.8,75.4,0,41,2.76,2.67,Yes
+EMP-0255,32,Female,Engineering,Software Engineer,148700,10.0,53.6,13.0,4.49,3.58,70.1,5.7,53.4,0,85,3.84,3.67,No
+EMP-0256,42,Male,Customer Support,Escalation Engineer,167200,10.3,58.5,18.5,1.83,2.79,41.1,8.7,92.0,5,28,3.26,2.84,Yes
+EMP-0257,44,Male,Product Management,Senior Product Manager,177300,1.1,44.8,2.5,3.14,2.93,81.9,5.2,48.0,3,21,3.56,3.17,No
+EMP-0258,46,Male,Engineering,Software Engineer,160600,8.6,37.7,2.0,4.18,3.72,77.8,3.3,38.1,2,23,2.93,1.92,No
+EMP-0259,50,Male,Engineering,Senior Software Engineer,159700,1.4,49.7,8.2,5.0,3.64,99.2,5.9,31.2,1,46,4.24,5.0,No
+EMP-0260,28,Prefer not to say,Sales & GTM,Account Executive,139900,0.6,39.3,0.2,5.0,5.0,81.6,1.0,11.9,0,79,3.62,3.31,No
+EMP-0261,36,Female,Engineering,Staff Engineer,267800,8.8,43.8,5.5,3.95,3.33,81.5,7.0,68.6,7,39,3.87,3.63,No
+EMP-0262,36,Male,Product Management,Senior Product Manager,207900,2.9,47.8,9.8,3.72,2.95,79.2,6.2,35.4,4,25,3.54,2.77,No
+EMP-0263,35,Female,Security Research,Security Analyst,117400,8.0,53.7,11.3,3.8,3.18,70.0,5.7,57.6,0,24,3.78,2.64,Yes
+EMP-0264,30,Non-Binary,Engineering,DevOps Engineer,168600,7.6,44.3,4.7,5.0,4.31,85.5,1.1,23.0,1,68,3.76,4.9,No
+EMP-0265,23,Male,Finance & Operations,Financial Analyst,103100,2.0,32.0,1.4,3.32,4.69,58.9,4.7,52.6,2,49,2.68,1.56,Yes
+EMP-0266,36,Male,Engineering,DevOps Engineer,143200,4.5,38.4,0.7,4.43,3.84,94.5,4.5,38.9,1,35,3.69,3.5,No
+EMP-0267,29,Female,Security Research,Threat Researcher,200500,1.6,44.4,7.3,3.82,3.39,59.1,5.8,47.7,6,6,4.0,2.18,No
+EMP-0268,36,Prefer not to say,Engineering,DevOps Engineer,164600,3.5,41.2,0.4,4.42,4.59,73.3,4.7,30.5,1,21,4.36,2.89,No
+EMP-0269,29,Male,Engineering,Software Engineer,175300,8.0,48.0,5.1,3.11,4.49,61.5,6.3,36.6,3,66,3.73,2.65,No
+EMP-0270,26,Male,Engineering,Staff Engineer,220300,5.0,51.4,13.4,2.56,2.46,47.3,8.1,72.2,3,48,2.55,2.38,No
+EMP-0271,37,Prefer not to say,Engineering,Senior Software Engineer,154600,3.6,45.8,5.5,3.05,3.44,65.7,5.3,34.0,1,42,2.69,3.28,Yes
+EMP-0272,37,Female,Engineering,Software Engineer,143900,3.6,44.7,2.3,2.1,3.04,55.6,4.7,64.8,7,60,3.01,1.0,No
+EMP-0273,40,Female,Engineering,DevOps Engineer,160100,6.5,34.4,0.3,3.06,5.0,72.8,3.7,32.2,0,71,3.54,2.96,No
+EMP-0274,53,Male,Sales & GTM,Regional Sales Manager,230500,4.8,48.0,10.7,3.03,3.28,63.1,8.7,58.3,4,40,3.23,3.17,No
+EMP-0275,38,Female,Customer Support,Technical Account Manager,131900,3.7,50.2,8.7,2.61,3.69,54.0,6.8,64.0,2,35,2.36,2.05,No
+EMP-0276,39,Female,Cloud & Infrastructure,SRE,174300,6.2,44.7,9.3,3.34,3.29,67.9,8.4,80.8,4,39,2.4,4.58,No
+EMP-0277,27,Female,Security Research,Vulnerability Engineer,159200,6.0,54.0,13.2,2.54,2.29,27.5,9.3,97.2,6,34,1.55,2.73,Yes
+EMP-0278,25,Female,Cloud & Infrastructure,Platform Engineer,148800,2.6,45.1,5.8,2.36,2.01,58.3,7.5,63.1,7,16,1.0,3.04,Yes
+EMP-0279,48,Male,Finance & Operations,FP&A Analyst,117200,5.5,38.6,0.0,2.78,2.84,60.1,7.2,17.5,4,15,3.35,2.73,No
+EMP-0280,28,Male,Product Management,Product Manager,166600,5.8,50.3,11.0,3.34,4.32,67.1,7.9,58.6,4,13,5.0,3.18,No
+EMP-0281,27,Female,Engineering,DevOps Engineer,163800,4.3,44.5,4.9,4.82,4.17,94.7,6.8,28.0,2,64,4.9,4.4,No
+EMP-0282,35,Male,Engineering,Senior Software Engineer,187400,2.4,52.2,10.3,3.57,2.89,67.6,6.2,66.5,9,25,2.54,5.0,No
+EMP-0283,35,Male,Engineering,Senior Software Engineer,188700,3.4,43.0,8.4,3.02,2.79,66.5,8.9,79.6,6,76,3.5,3.91,Yes
+EMP-0284,28,Male,Security Research,Vulnerability Engineer,171900,2.0,45.5,5.3,3.09,2.7,61.0,6.3,71.4,7,34,2.09,4.21,No
+EMP-0285,33,Male,Sales & GTM,Regional Sales Manager,211200,5.6,46.0,5.8,3.45,4.08,62.5,5.5,67.7,3,77,2.21,4.76,No
+EMP-0286,46,Non-Binary,Cloud & Infrastructure,Platform Engineer,139000,1.1,40.0,2.2,3.8,5.0,85.2,1.0,32.4,2,37,2.34,3.47,No
+EMP-0287,29,Female,Engineering,Senior Software Engineer,192500,8.0,50.9,14.6,3.01,2.31,66.5,8.2,95.4,10,23,3.18,4.59,No
+EMP-0288,24,Female,Security Research,Security Analyst,147600,3.0,43.6,6.1,3.84,4.18,75.0,3.6,50.5,7,65,3.17,3.95,No
+EMP-0289,43,Male,Sales & GTM,Sales Engineer,169000,5.9,52.0,10.6,3.72,3.11,71.7,7.7,78.3,9,64,3.54,3.38,No
+EMP-0290,40,Male,Engineering,Software Engineer,155400,7.9,38.5,1.0,4.68,4.4,79.9,1.7,13.8,3,28,3.94,3.52,No
+EMP-0291,30,Male,Product Management,Senior Product Manager,190800,7.5,46.5,3.9,4.25,4.93,91.6,7.2,28.5,6,28,3.12,1.62,No
+EMP-0292,23,Male,Engineering,Staff Engineer,245000,2.0,46.7,8.8,4.39,3.07,58.5,6.9,82.6,3,28,3.41,3.51,No
+EMP-0293,29,Male,Finance & Operations,FP&A Analyst,119700,3.8,32.0,0.0,4.31,5.0,69.4,6.3,37.3,2,33,2.54,1.89,Yes
+EMP-0294,35,Female,Engineering,Software Engineer,182400,3.5,43.9,3.1,3.6,3.88,56.6,3.7,51.3,4,36,2.23,1.82,No
+EMP-0295,45,Female,Product Management,Senior Product Manager,245800,11.4,46.9,7.5,3.39,3.13,57.7,8.5,61.1,0,36,2.13,3.31,Yes
+EMP-0296,27,Female,Finance & Operations,FP&A Analyst,126100,2.4,43.3,4.7,3.94,4.98,70.6,1.1,26.5,1,7,4.02,2.27,No
+EMP-0297,35,Female,People & HR,Talent Specialist,91400,2.4,36.1,0.2,4.34,4.6,75.9,3.1,0.0,1,32,3.21,3.24,No
+EMP-0298,41,Female,Product Management,Product Manager,201700,8.3,41.1,4.3,3.04,3.56,72.6,4.2,40.8,3,53,1.81,3.33,Yes
+EMP-0299,22,Male,Customer Support,Escalation Engineer,117000,1.0,50.9,12.7,2.49,3.87,48.2,6.4,59.0,5,39,3.26,3.41,Yes
+EMP-0300,44,Female,Sales & GTM,Sales Engineer,191800,3.7,45.6,7.3,4.28,4.18,76.0,5.2,49.4,3,32,2.27,2.45,No
+EMP-0301,26,Female,Customer Support,Technical Account Manager,167500,5.0,44.0,2.5,4.05,5.0,90.1,2.7,29.7,2,30,4.73,4.04,No
+EMP-0302,38,Male,Engineering,DevOps Engineer,138900,6.9,50.9,14.4,2.92,1.0,55.9,6.6,62.7,2,31,2.88,3.15,No
+EMP-0303,38,Male,Sales & GTM,Regional Sales Manager,206100,1.5,56.9,16.1,2.97,2.76,67.4,7.8,78.5,4,66,3.91,3.64,Yes
+EMP-0304,44,Female,Sales & GTM,Regional Sales Manager,222600,10.1,51.9,15.5,4.07,3.05,64.6,7.6,76.9,18,17,4.26,2.12,No
+EMP-0305,40,Male,Product Management,Senior Product Manager,209500,6.9,45.5,9.5,3.9,3.22,49.0,7.8,89.6,5,52,2.59,3.08,Yes
+EMP-0306,22,Male,Cloud & Infrastructure,Cloud Architect,187000,1.0,50.7,12.2,3.99,3.39,61.2,7.3,67.6,7,47,3.42,4.22,Yes
+EMP-0307,29,Male,Security Research,Security Analyst,144400,6.9,36.9,2.4,4.87,4.6,93.2,5.4,25.5,2,49,3.8,4.09,No
+EMP-0308,37,Male,Sales & GTM,Regional Sales Manager,174900,5.5,39.7,0.0,4.22,4.83,86.6,1.5,0.0,2,26,3.43,2.55,No
+EMP-0309,34,Female,Security Research,Threat Researcher,169300,4.1,49.4,9.7,4.75,3.03,74.2,6.1,70.6,6,33,3.64,2.77,No
+EMP-0310,39,Non-Binary,Engineering,DevOps Engineer,139300,4.9,46.3,8.8,3.4,4.22,53.4,7.0,65.3,8,37,2.24,2.38,No
+EMP-0311,42,Female,Cloud & Infrastructure,Cloud Architect,191400,1.4,41.2,3.4,3.47,4.72,69.5,4.5,32.3,0,30,3.83,2.67,No
+EMP-0312,40,Male,Cloud & Infrastructure,Platform Engineer,176600,14.3,44.4,2.9,3.55,4.14,66.0,3.6,14.6,1,40,2.95,1.85,No
+EMP-0313,34,Male,Engineering,Software Engineer,156700,4.1,50.1,10.2,3.23,3.51,50.4,7.8,50.4,2,48,3.67,3.13,Yes
+EMP-0314,22,Female,Security Research,Threat Researcher,167800,1.0,46.4,2.7,4.25,4.74,82.2,3.8,32.1,1,79,4.11,3.81,No
+EMP-0315,32,Female,Security Research,Security Analyst,159300,4.9,41.3,2.6,3.15,4.94,74.7,2.8,28.3,1,42,3.9,2.56,Yes
+EMP-0316,39,Male,Security Research,Security Analyst,138600,2.8,43.9,1.3,3.91,3.95,79.5,5.3,14.0,3,10,3.63,3.17,Yes
+EMP-0317,27,Male,Security Research,Vulnerability Engineer,174000,6.0,49.8,12.3,2.78,3.83,78.4,6.6,64.9,5,59,3.88,3.06,No
+EMP-0318,41,Female,Customer Support,Escalation Engineer,149500,5.8,41.1,3.7,2.74,4.29,65.7,3.6,15.4,3,43,3.9,4.18,No
+EMP-0319,43,Male,Security Research,Security Analyst,180400,17.6,53.9,13.7,3.68,4.32,62.3,6.0,64.1,1,70,4.6,2.48,No
+EMP-0320,37,Male,People & HR,Talent Specialist,96800,2.8,40.2,1.7,3.61,5.0,75.0,1.4,18.9,13,62,3.47,2.74,No
+EMP-0321,22,Male,Finance & Operations,FP&A Analyst,114600,1.0,40.5,0.7,3.14,3.84,71.6,3.0,23.8,1,29,3.6,2.51,No
+EMP-0322,25,Male,Cloud & Infrastructure,Platform Engineer,132000,4.0,49.2,10.2,1.65,5.0,33.6,7.1,67.2,14,48,4.15,2.25,Yes
+EMP-0323,51,Female,Security Research,Vulnerability Engineer,176700,7.3,45.3,3.9,2.64,2.12,65.1,6.5,63.8,3,34,2.91,3.69,No
+EMP-0324,31,Male,Sales & GTM,Sales Engineer,181200,10.0,40.9,2.6,3.23,4.28,61.1,6.2,62.6,2,40,2.2,3.05,No
+EMP-0325,22,Female,Product Management,Product Manager,166200,1.0,38.8,0.0,3.6,3.99,54.4,4.1,31.0,4,52,3.82,3.3,No
+EMP-0326,46,Male,Sales & GTM,Sales Engineer,133700,2.3,53.9,11.4,3.96,4.07,72.6,6.3,53.7,4,65,3.15,4.37,No
+EMP-0327,36,Female,Product Management,Product Manager,219200,3.0,32.0,0.4,5.0,4.36,78.6,1.3,12.5,3,61,2.38,4.42,No
+EMP-0328,45,Male,Sales & GTM,Sales Engineer,168300,4.7,51.8,12.0,3.33,2.4,56.5,6.2,63.3,4,35,3.76,1.8,No
+EMP-0329,38,Female,Sales & GTM,Regional Sales Manager,187900,7.5,45.4,6.5,4.95,3.69,71.6,4.2,50.8,3,84,4.55,3.79,No
+EMP-0330,39,Female,Security Research,Vulnerability Engineer,205600,2.5,48.0,7.5,3.76,2.51,68.7,6.0,52.6,11,36,1.94,3.45,No
+EMP-0331,38,Male,Customer Support,Escalation Engineer,159000,3.5,53.2,17.0,2.34,2.5,70.7,9.6,89.9,3,13,4.18,2.84,Yes
+EMP-0332,41,Male,Engineering,Staff Engineer,214000,2.6,44.0,4.9,3.13,3.02,60.2,7.5,54.5,5,20,1.22,3.54,Yes
+EMP-0333,54,Male,Customer Support,Support Engineer,132500,8.4,43.4,4.4,3.12,3.21,40.2,8.8,39.7,3,57,2.97,1.68,No
+EMP-0334,43,Non-Binary,Finance & Operations,Financial Analyst,148400,14.1,40.1,1.0,4.76,4.83,97.6,1.5,10.1,5,46,5.0,4.38,No
+EMP-0335,23,Non-Binary,Engineering,Software Engineer,173000,2.0,42.5,4.8,3.09,4.1,62.9,7.1,56.3,8,46,3.1,3.7,No
+EMP-0336,39,Male,Sales & GTM,Account Executive,184300,6.5,45.4,7.0,3.29,2.86,51.2,8.4,62.7,8,29,3.41,2.48,No
+EMP-0337,45,Female,Engineering,Staff Engineer,214300,9.1,45.3,6.7,2.65,2.56,69.2,5.4,35.0,0,31,4.02,2.67,No
+EMP-0338,45,Male,Customer Support,Escalation Engineer,165500,3.9,56.2,18.1,1.26,2.12,40.3,10.0,100.0,7,21,1.86,1.75,Yes
+EMP-0339,32,Male,Engineering,Staff Engineer,186100,1.5,33.6,0.0,3.53,4.84,64.4,5.0,34.8,4,47,3.44,2.97,No
+EMP-0340,45,Female,Finance & Operations,Financial Analyst,125900,9.9,38.4,0.0,4.32,4.97,65.6,2.6,7.1,1,37,3.52,2.75,No
+EMP-0341,43,Female,Engineering,Staff Engineer,219100,1.4,44.1,4.6,4.46,4.56,65.8,3.9,9.0,16,42,4.96,2.08,No
+EMP-0342,57,Male,People & HR,Talent Specialist,115100,11.8,45.9,6.2,4.35,4.49,69.7,3.9,32.1,0,50,2.44,3.82,No
+EMP-0343,29,Male,Product Management,Product Manager,156500,2.6,33.7,1.6,4.04,5.0,78.9,1.0,21.8,4,40,3.08,4.37,No
+EMP-0344,31,Male,Sales & GTM,Account Executive,159600,1.2,58.4,19.0,2.36,3.79,45.1,9.0,86.1,12,18,2.54,3.23,No
+EMP-0345,33,Prefer not to say,Product Management,Senior Product Manager,246500,3.2,44.8,6.4,4.39,5.0,69.3,3.8,21.9,4,15,2.53,2.98,No
+EMP-0346,31,Male,Product Management,Senior Product Manager,185800,4.4,40.6,0.0,3.85,3.23,86.3,2.2,24.0,2,92,4.36,3.63,No
+EMP-0347,28,Male,People & HR,Talent Specialist,100500,5.1,39.9,0.6,3.0,2.73,69.5,4.4,51.1,5,65,3.52,3.23,No
+EMP-0348,22,Female,Security Research,Security Analyst,105400,1.0,41.6,0.0,2.36,4.07,63.9,2.3,16.1,2,58,2.86,2.3,No
+EMP-0349,32,Male,Sales & GTM,Regional Sales Manager,234400,5.4,52.4,13.7,3.17,3.0,64.7,9.0,75.8,6,28,2.89,2.68,No
+EMP-0350,39,Female,Engineering,DevOps Engineer,185600,13.4,49.3,6.7,4.1,3.15,58.8,7.0,70.1,4,39,2.9,2.84,No
+EMP-0351,31,Male,Sales & GTM,Regional Sales Manager,158900,4.3,45.2,6.4,3.02,4.02,57.4,5.0,31.0,3,29,2.93,3.47,No
+EMP-0352,51,Male,Engineering,Senior Software Engineer,211800,5.6,51.8,9.9,3.62,2.53,54.1,7.4,79.6,7,20,2.3,3.26,No
+EMP-0353,36,Female,Sales & GTM,Regional Sales Manager,207100,5.3,38.7,0.0,4.1,3.83,68.0,2.3,41.9,3,33,3.11,3.44,No
+EMP-0354,46,Female,Sales & GTM,Sales Engineer,167400,1.1,44.5,6.6,1.8,3.18,29.1,7.0,60.3,5,56,3.02,1.91,No
+EMP-0355,38,Male,Cloud & Infrastructure,Platform Engineer,169300,1.7,40.4,1.4,3.18,3.9,63.3,4.7,35.8,3,58,2.72,3.84,No
+EMP-0356,42,Female,Sales & GTM,Sales Engineer,151000,4.7,46.1,3.9,3.14,4.31,75.9,5.5,53.7,1,26,3.46,3.25,No
+EMP-0357,38,Male,Customer Support,Support Engineer,116700,6.1,43.4,2.9,3.69,3.61,85.6,5.8,40.8,1,45,3.52,5.0,No
+EMP-0358,47,Male,Product Management,Product Manager,150700,0.8,46.4,4.4,3.66,3.33,78.4,4.5,15.0,2,52,2.93,2.91,No
+EMP-0359,36,Male,Cloud & Infrastructure,Cloud Architect,258300,13.8,48.1,5.8,5.0,3.83,83.7,3.5,29.7,4,33,3.24,3.38,No
+EMP-0360,40,Female,Sales & GTM,Regional Sales Manager,202300,6.4,54.5,15.3,3.12,2.77,86.4,9.0,76.7,4,51,5.0,5.0,No
+EMP-0361,39,Male,Finance & Operations,Financial Analyst,114400,4.5,32.6,1.6,4.21,5.0,74.5,3.3,26.1,1,49,5.0,3.42,No
+EMP-0362,33,Female,Engineering,Software Engineer,153900,6.2,48.5,9.8,2.37,2.34,46.5,6.3,56.3,8,47,2.48,3.19,Yes
+EMP-0363,39,Male,Engineering,Software Engineer,132100,3.0,46.0,7.6,1.85,2.5,58.7,7.0,65.0,5,41,2.6,2.38,Yes
+EMP-0364,54,Female,Engineering,DevOps Engineer,155500,5.1,53.4,14.0,2.98,2.67,57.4,9.9,94.2,4,37,2.47,4.59,Yes
+EMP-0365,33,Male,Sales & GTM,Account Executive,151900,5.7,45.6,5.7,3.51,4.12,62.5,6.7,45.3,2,27,4.23,2.23,No
+EMP-0366,39,Male,Cloud & Infrastructure,SRE,174600,9.9,50.0,8.8,2.14,2.46,64.7,6.2,46.0,2,25,3.02,3.55,No
+EMP-0367,46,Female,Customer Support,Support Engineer,107600,4.0,38.8,0.0,4.18,5.0,72.5,1.3,26.2,1,14,3.52,2.83,No
+EMP-0368,45,Female,Customer Support,Technical Account Manager,127400,1.4,42.5,0.9,3.92,5.0,77.1,1.6,8.0,11,39,5.0,3.08,No
+EMP-0369,36,Female,Security Research,Threat Researcher,165700,2.3,55.0,14.2,2.64,2.08,41.9,8.0,88.5,2,48,3.32,2.0,Yes
+EMP-0370,22,Female,Finance & Operations,FP&A Analyst,115700,1.0,47.5,8.3,4.77,4.6,91.3,6.9,27.1,4,25,4.07,4.43,No
+EMP-0371,40,Female,Customer Support,Escalation Engineer,120900,1.5,58.3,18.7,2.84,1.0,59.3,8.7,85.1,7,44,3.76,3.01,Yes
+EMP-0372,22,Non-Binary,Security Research,Vulnerability Engineer,141900,1.0,48.9,14.7,3.1,3.58,70.4,6.4,68.4,5,48,2.83,2.18,No
+EMP-0373,48,Male,Security Research,Vulnerability Engineer,147500,2.3,44.3,2.6,3.88,3.46,78.9,4.0,31.4,4,17,4.23,4.35,No
+EMP-0374,37,Male,Security Research,Security Analyst,114600,3.6,45.3,5.7,3.37,4.17,64.1,4.8,29.5,1,35,2.61,2.81,No
+EMP-0375,44,Prefer not to say,Engineering,DevOps Engineer,170600,6.4,47.4,5.6,4.25,3.09,99.6,5.4,13.6,4,69,4.51,3.54,No
+EMP-0376,28,Female,Engineering,Staff Engineer,202300,3.5,41.4,1.3,4.49,3.97,86.7,2.5,41.6,4,54,2.88,3.99,No
+EMP-0377,23,Male,Finance & Operations,Operations Manager,135500,2.0,33.2,0.0,3.57,3.78,72.4,4.9,39.9,2,13,3.06,3.67,No
+EMP-0378,38,Male,Cloud & Infrastructure,Platform Engineer,145700,4.5,39.7,2.0,3.12,3.84,39.8,4.3,53.4,5,42,2.43,1.32,Yes
+EMP-0379,35,Male,Security Research,Vulnerability Engineer,208600,2.2,36.8,0.0,2.93,5.0,54.2,7.3,56.9,10,32,2.54,3.86,No
+EMP-0380,31,Male,Customer Support,Technical Account Manager,174600,5.8,45.3,5.6,3.17,3.47,54.1,4.1,49.6,5,52,2.95,3.16,No
+EMP-0381,36,Male,Sales & GTM,Account Executive,153200,5.2,46.2,6.1,3.21,4.58,55.9,8.3,58.3,5,29,1.26,2.96,No
+EMP-0382,58,Female,Finance & Operations,Operations Manager,146500,6.8,35.6,0.0,4.17,4.14,69.4,5.1,39.0,3,40,3.27,3.14,Yes
+EMP-0383,42,Male,Product Management,Product Manager,164900,7.7,56.7,16.2,2.87,3.3,65.1,7.5,87.1,16,25,2.97,1.8,Yes
+EMP-0384,44,Prefer not to say,Cloud & Infrastructure,SRE,201900,10.1,48.4,8.4,4.5,2.28,62.6,5.9,51.4,4,42,4.03,3.34,No
+EMP-0385,42,Non-Binary,Security Research,Threat Researcher,175700,6.5,37.2,0.7,4.26,4.27,61.0,2.3,41.4,5,26,3.69,2.04,Yes
+EMP-0386,48,Female,People & HR,Talent Specialist,96300,5.1,50.1,11.7,2.81,2.51,64.4,5.4,43.5,1,36,2.89,3.0,No
+EMP-0387,34,Male,Customer Support,Escalation Engineer,135700,6.8,43.2,3.4,3.04,4.91,75.1,4.7,18.6,5,23,2.93,3.37,No
+EMP-0388,22,Female,People & HR,Talent Specialist,95200,1.0,38.9,0.2,4.98,4.48,60.6,3.0,31.0,4,54,3.3,4.2,No
+EMP-0389,34,Male,Engineering,Staff Engineer,250000,3.0,52.9,10.6,4.15,1.68,60.2,5.0,41.4,4,40,4.64,2.53,No
+EMP-0390,42,Female,Product Management,Senior Product Manager,225000,11.0,42.2,3.7,4.49,2.86,67.6,8.5,82.1,7,21,2.71,4.43,No
+EMP-0391,28,Non-Binary,Sales & GTM,Regional Sales Manager,226200,3.0,47.8,7.2,4.81,2.51,86.7,6.4,68.7,9,61,2.72,4.08,No
+EMP-0392,34,Male,Engineering,Software Engineer,121400,2.4,42.2,4.1,2.56,4.38,72.3,4.8,62.4,7,37,2.42,2.87,No
+EMP-0393,30,Female,Sales & GTM,Regional Sales Manager,216400,6.5,52.6,15.4,1.96,2.91,37.8,7.5,88.1,4,39,2.07,2.26,No
+EMP-0394,48,Female,Customer Support,Technical Account Manager,114500,3.2,33.7,0.3,1.8,4.26,56.8,3.4,23.1,2,47,3.58,1.98,No
+EMP-0395,42,Male,Engineering,Staff Engineer,274500,7.7,49.3,8.2,4.41,2.89,71.8,5.9,30.3,3,48,3.55,3.46,No
+EMP-0396,41,Female,Cloud & Infrastructure,Platform Engineer,165100,9.7,48.5,9.1,4.21,4.03,78.9,5.6,58.9,6,56,4.45,2.53,No
+EMP-0397,41,Male,Product Management,Product Manager,173600,2.6,38.8,1.2,4.47,3.73,100.0,3.5,7.8,4,42,4.29,4.31,No
+EMP-0398,35,Male,Security Research,Vulnerability Engineer,199500,7.0,53.9,14.0,2.85,3.35,73.1,8.3,83.4,4,55,5.0,2.63,No
+EMP-0399,37,Male,Cloud & Infrastructure,Cloud Architect,208600,2.9,43.8,3.4,3.62,4.12,66.4,5.1,46.8,2,39,3.3,2.46,No
+EMP-0400,26,Female,Cloud & Infrastructure,Cloud Architect,201600,3.8,49.0,10.6,3.37,2.89,56.2,7.9,65.1,5,50,3.14,3.46,No
+EMP-0401,22,Male,Security Research,Threat Researcher,172200,1.0,48.7,10.1,3.35,3.2,57.1,7.1,68.6,5,45,2.22,2.65,No
+EMP-0402,37,Female,Finance & Operations,Operations Manager,120500,3.1,49.8,9.8,3.7,3.37,84.1,6.1,56.2,3,61,4.06,3.26,No
+EMP-0403,38,Non-Binary,Product Management,Product Manager,161900,5.3,42.2,0.0,4.73,4.54,82.6,3.3,18.5,2,57,3.51,4.12,No
+EMP-0404,45,Female,Engineering,Staff Engineer,258300,4.1,53.7,15.1,3.1,1.76,41.1,9.6,98.1,3,35,3.93,3.35,No
+EMP-0405,48,Female,People & HR,Talent Specialist,135800,7.8,39.2,0.0,4.47,4.6,70.0,3.6,42.0,6,31,2.53,3.32,No
+EMP-0406,48,Female,Finance & Operations,Operations Manager,167200,7.8,41.3,2.3,4.73,4.93,81.7,3.0,21.1,5,41,3.76,3.39,No
+EMP-0407,27,Non-Binary,Security Research,Vulnerability Engineer,180200,3.1,40.2,1.1,2.98,4.49,47.9,3.7,23.7,2,22,3.5,1.76,No
+EMP-0408,33,Female,Product Management,Senior Product Manager,195200,5.7,34.8,0.0,5.0,4.91,86.2,2.8,30.9,3,26,3.52,3.59,No
+EMP-0409,39,Male,Engineering,Senior Software Engineer,184300,8.6,42.5,3.2,4.38,3.75,84.1,4.9,15.1,3,8,2.79,3.34,No
+EMP-0410,56,Male,People & HR,HR Business Partner,114600,2.1,38.0,1.5,4.95,5.0,100.0,2.2,16.5,2,20,4.51,4.04,No
+EMP-0411,48,Male,Customer Support,Escalation Engineer,150300,4.0,53.7,15.4,4.04,3.01,64.2,6.7,65.2,2,76,5.0,3.78,No
+EMP-0412,45,Prefer not to say,Sales & GTM,Sales Engineer,189600,5.5,50.0,10.8,3.62,2.0,68.3,8.9,66.5,7,30,2.39,3.07,No
+EMP-0413,32,Male,Engineering,DevOps Engineer,161200,2.0,48.5,5.7,2.98,4.17,77.6,6.5,58.8,3,76,3.99,4.16,No
+EMP-0414,28,Non-Binary,Finance & Operations,FP&A Analyst,125200,3.3,42.1,4.9,2.84,2.16,53.9,8.5,74.4,8,46,1.02,2.99,No
+EMP-0415,42,Female,Engineering,DevOps Engineer,180100,12.5,44.2,5.5,3.83,4.07,68.0,3.9,27.1,3,41,3.94,3.34,No
+EMP-0416,26,Male,Security Research,Security Analyst,122500,3.0,41.0,0.0,3.56,3.57,49.8,5.9,57.8,5,16,1.74,2.98,No
+EMP-0417,34,Male,Engineering,DevOps Engineer,152700,3.2,34.2,0.0,4.24,4.01,83.1,1.0,4.3,1,43,2.93,3.66,No
+EMP-0418,35,Male,Customer Support,Escalation Engineer,146800,6.5,44.6,5.6,2.14,3.54,49.7,7.2,72.4,7,70,2.2,2.91,No
+EMP-0419,49,Male,Engineering,Staff Engineer,181800,1.8,44.6,6.4,3.78,3.1,75.9,3.5,16.7,2,73,3.19,4.7,No
+EMP-0420,33,Prefer not to say,Finance & Operations,Operations Manager,133300,4.1,41.3,1.1,5.0,4.72,100.0,1.6,13.8,3,54,4.18,5.0,No
+EMP-0421,22,Male,Sales & GTM,Regional Sales Manager,207900,1.0,52.9,14.9,2.61,2.3,47.6,9.2,86.7,7,27,1.75,4.02,Yes
+EMP-0422,40,Male,Engineering,Software Engineer,106800,5.3,51.1,8.7,2.99,2.58,49.8,6.1,52.9,2,33,3.07,4.61,No
+EMP-0423,30,Male,Engineering,Staff Engineer,193300,0.4,44.4,3.2,3.32,4.7,61.3,3.5,36.0,2,21,2.94,1.9,No
+EMP-0424,36,Female,Engineering,Software Engineer,175700,4.8,53.1,10.2,4.0,3.35,77.8,5.8,45.8,1,55,4.72,2.0,No
+EMP-0425,35,Female,Sales & GTM,Sales Engineer,172200,5.6,54.8,13.9,4.21,3.11,70.6,8.9,80.0,2,66,3.7,2.97,Yes
+EMP-0426,33,Female,Product Management,Product Manager,155400,3.4,41.0,4.2,2.55,4.8,63.3,2.9,40.5,3,45,2.4,3.29,No
+EMP-0427,42,Female,Engineering,Senior Software Engineer,150300,3.6,44.0,8.1,5.0,4.52,91.8,5.1,43.2,3,36,2.97,3.08,No
+EMP-0428,23,Female,Product Management,Product Manager,151800,2.0,37.7,1.0,4.42,5.0,70.9,2.1,15.1,4,59,4.73,1.8,No
+EMP-0429,31,Male,Engineering,Staff Engineer,206900,4.1,45.1,4.6,4.45,3.65,79.3,6.1,36.1,2,31,3.98,4.26,No
+EMP-0430,41,Male,Product Management,Product Manager,183700,11.1,42.0,2.2,3.36,2.84,85.6,6.2,48.1,3,51,2.62,5.0,No
+EMP-0431,30,Non-Binary,Finance & Operations,FP&A Analyst,132000,8.0,41.6,3.0,4.35,4.16,64.2,1.3,22.0,3,54,3.24,4.34,No
+EMP-0432,22,Male,Customer Support,Support Engineer,87200,1.0,38.6,0.0,4.0,5.0,77.8,5.1,28.7,0,32,3.12,4.21,No
+EMP-0433,41,Female,Customer Support,Support Engineer,94600,3.3,43.8,3.4,2.86,4.0,73.7,4.3,53.2,6,32,2.86,3.45,Yes
+EMP-0434,45,Female,Product Management,Senior Product Manager,189800,7.5,38.5,3.0,2.07,1.43,58.9,5.8,65.1,4,26,1.95,2.48,Yes
+EMP-0435,35,Female,Engineering,Senior Software Engineer,189700,5.0,48.4,7.2,4.43,3.85,79.9,4.6,44.9,1,64,2.8,3.31,No
+EMP-0436,22,Prefer not to say,Engineering,DevOps Engineer,141900,1.0,56.6,15.9,2.94,3.3,81.2,8.2,51.9,3,81,4.56,5.0,No
+EMP-0437,41,Female,Engineering,Software Engineer,149000,3.7,36.0,0.6,3.54,4.11,54.7,7.4,58.2,6,42,3.05,2.94,No
+EMP-0438,22,Male,Cloud & Infrastructure,Platform Engineer,137700,1.0,43.7,4.8,3.42,4.49,82.5,4.9,32.2,1,35,3.27,2.85,No
+EMP-0439,38,Non-Binary,Customer Support,Support Engineer,124200,6.3,45.6,5.1,3.34,4.12,63.8,4.7,27.7,1,37,3.43,4.22,No
+EMP-0440,28,Prefer not to say,Sales & GTM,Sales Engineer,141900,3.4,42.9,3.6,5.0,3.82,78.6,4.0,44.0,4,46,5.0,4.28,No
+EMP-0441,26,Female,Product Management,Senior Product Manager,199500,1.3,45.0,6.6,3.48,4.54,71.6,2.7,38.2,2,29,3.41,2.5,No
+EMP-0442,32,Female,Engineering,Staff Engineer,213200,5.2,41.7,5.6,3.01,3.21,60.3,6.8,63.3,9,39,4.3,3.02,No
+EMP-0443,34,Female,Customer Support,Technical Account Manager,126100,4.5,42.9,3.3,3.11,3.76,63.6,5.6,51.5,8,46,2.81,2.81,No
+EMP-0444,30,Female,Engineering,Senior Software Engineer,180000,4.0,54.7,15.2,2.7,2.35,62.4,6.7,69.4,4,35,3.15,3.31,No
+EMP-0445,40,Female,Security Research,Vulnerability Engineer,189700,7.5,55.8,19.0,3.2,1.64,80.9,7.8,76.7,4,43,3.34,4.19,No
+EMP-0446,32,Male,Customer Support,Escalation Engineer,162500,6.4,45.6,5.3,3.28,3.69,63.9,5.9,58.8,4,35,2.66,2.53,No
+EMP-0447,44,Male,People & HR,HR Business Partner,112600,1.4,32.0,0.0,4.3,5.0,73.6,3.9,36.6,4,41,3.32,4.21,No
+EMP-0448,38,Male,Sales & GTM,Account Executive,153900,4.5,54.4,15.4,3.66,3.59,77.9,5.9,54.1,2,35,4.08,3.34,No
+EMP-0449,30,Male,Engineering,Senior Software Engineer,146500,1.7,50.2,12.6,2.9,3.31,50.4,8.7,96.7,11,62,2.69,5.0,Yes
+EMP-0450,28,Female,Sales & GTM,Account Executive,174800,3.1,45.3,6.5,3.74,2.37,79.0,6.1,51.8,4,14,3.33,3.53,Yes
+EMP-0451,22,Male,Engineering,Software Engineer,139000,1.0,54.7,15.1,3.01,1.7,66.6,6.9,54.3,3,66,3.98,3.16,No
+EMP-0452,38,Male,Finance & Operations,FP&A Analyst,136100,1.6,39.5,0.0,3.65,4.31,81.3,2.7,5.9,6,46,2.76,3.76,No
+EMP-0453,33,Male,Customer Support,Technical Account Manager,146500,5.7,49.6,10.1,4.14,3.31,59.4,9.0,42.5,6,50,4.25,2.95,No
+EMP-0454,22,Non-Binary,Engineering,Senior Software Engineer,144300,1.0,53.8,16.5,2.67,2.16,32.9,6.3,65.3,8,45,3.44,1.67,Yes
+EMP-0455,31,Female,Engineering,Senior Software Engineer,198000,4.3,44.6,3.1,4.86,5.0,68.0,3.3,19.7,3,29,3.23,3.04,No
+EMP-0456,28,Female,Engineering,Staff Engineer,180000,2.9,40.8,1.0,3.86,3.86,79.1,6.1,54.3,5,25,1.67,3.02,No
+EMP-0457,48,Female,People & HR,Talent Specialist,106900,1.5,32.4,0.0,4.37,4.78,63.5,3.0,20.5,6,18,3.18,1.85,Yes
+EMP-0458,22,Male,Cloud & Infrastructure,SRE,155700,1.0,42.2,1.6,4.68,4.86,88.6,2.7,27.7,2,37,3.68,3.19,No
+EMP-0459,24,Non-Binary,Product Management,Product Manager,161100,3.0,51.7,12.7,3.2,3.25,57.2,7.8,61.6,5,43,4.89,1.43,Yes
+EMP-0460,45,Female,Sales & GTM,Sales Engineer,157500,5.2,47.4,8.8,3.72,5.0,68.7,6.9,46.8,5,30,3.81,2.94,No
+EMP-0461,47,Male,Sales & GTM,Regional Sales Manager,310000,10.3,53.5,14.8,3.53,2.16,69.0,8.4,64.9,3,52,4.29,3.38,No
+EMP-0462,29,Male,Engineering,Staff Engineer,230300,8.0,43.6,2.5,2.24,3.25,68.8,4.4,63.6,3,4,2.35,3.3,No
+EMP-0463,30,Female,People & HR,Talent Specialist,101900,4.4,34.3,0.0,4.17,3.76,86.1,2.4,5.2,3,33,3.39,2.89,No
+EMP-0464,41,Female,Security Research,Threat Researcher,155500,3.1,39.5,1.0,4.5,5.0,87.6,3.7,23.1,4,60,4.37,3.17,No
+EMP-0465,22,Male,Sales & GTM,Account Executive,111800,1.0,44.6,4.3,3.92,4.15,81.7,3.4,31.5,1,35,2.58,2.56,No
+EMP-0466,22,Male,Customer Support,Support Engineer,104300,1.0,47.2,10.9,3.08,3.04,57.4,8.4,74.7,4,28,4.14,3.26,No
+EMP-0467,33,Male,Sales & GTM,Regional Sales Manager,232500,1.8,57.0,20.8,3.41,1.58,72.4,10.0,88.8,5,31,3.95,3.3,Yes
+EMP-0468,48,Female,People & HR,HR Business Partner,109600,5.3,37.6,4.0,3.14,5.0,78.0,2.5,24.8,4,0,3.73,2.46,No
+EMP-0469,32,Male,Engineering,Staff Engineer,252500,6.6,47.8,6.8,3.02,3.61,73.0,6.4,50.5,4,26,3.1,3.47,No
+EMP-0470,36,Female,Cloud & Infrastructure,SRE,195300,3.6,50.3,11.9,1.64,3.8,43.4,8.7,91.3,11,59,2.52,3.48,No
+EMP-0471,45,Non-Binary,Cloud & Infrastructure,Platform Engineer,201500,17.3,50.4,12.5,3.42,3.26,64.6,9.3,66.7,11,30,4.87,2.88,No
+EMP-0472,53,Female,Cloud & Infrastructure,Cloud Architect,194000,1.8,33.6,1.9,4.06,4.84,70.8,5.6,55.5,1,43,3.9,5.0,No
+EMP-0473,31,Female,Engineering,Staff Engineer,183800,1.2,50.9,10.9,3.23,3.28,59.3,4.2,50.2,4,3,3.66,3.13,No
+EMP-0474,35,Male,Engineering,Software Engineer,169100,14.0,56.8,19.6,2.77,1.61,44.1,8.9,88.5,6,13,3.02,2.84,Yes
+EMP-0475,50,Male,Security Research,Security Analyst,137300,1.4,40.8,1.4,3.31,4.07,71.9,5.0,36.1,2,58,3.36,2.88,No
+EMP-0476,23,Male,Security Research,Security Analyst,139000,2.0,47.9,8.7,2.13,2.48,50.6,6.0,67.6,7,47,3.47,2.4,Yes
+EMP-0477,44,Male,Cloud & Infrastructure,Cloud Architect,195600,2.6,47.4,5.4,5.0,3.95,87.6,8.0,41.4,1,23,3.7,3.85,No
+EMP-0478,27,Prefer not to say,Sales & GTM,Regional Sales Manager,185800,5.6,52.2,13.9,3.12,3.44,65.5,9.6,74.4,7,28,3.95,2.65,No
+EMP-0479,36,Male,Sales & GTM,Regional Sales Manager,212000,3.4,49.8,10.0,2.74,3.66,47.3,5.7,56.2,6,38,2.66,2.75,No
+EMP-0480,34,Male,Cloud & Infrastructure,Platform Engineer,145300,6.7,51.5,12.9,2.28,3.03,37.6,7.5,77.1,3,20,2.11,2.76,Yes
+EMP-0481,28,Male,Cloud & Infrastructure,Platform Engineer,159400,7.0,39.4,1.0,3.72,4.21,68.8,2.8,29.2,4,5,3.43,2.36,No
+EMP-0482,27,Female,Engineering,DevOps Engineer,120900,1.3,45.4,6.3,2.74,4.37,43.8,5.3,54.3,4,31,1.89,1.71,Yes
+EMP-0483,38,Male,Sales & GTM,Regional Sales Manager,197700,2.4,44.8,5.3,4.53,4.27,66.6,4.9,37.9,2,48,3.05,2.84,No
+EMP-0484,44,Female,Security Research,Threat Researcher,171100,7.0,46.3,8.2,3.58,4.33,81.3,7.2,71.9,2,54,2.9,4.0,Yes
+EMP-0485,34,Male,Engineering,Software Engineer,148500,8.6,57.5,17.8,4.61,3.33,60.2,6.9,65.2,6,56,3.79,3.37,No
+EMP-0486,36,Female,Cloud & Infrastructure,SRE,163700,4.9,47.6,5.7,4.67,3.79,100.0,1.3,46.8,1,23,5.0,4.62,No
+EMP-0487,40,Prefer not to say,Cloud & Infrastructure,Cloud Architect,192700,5.9,44.3,5.9,3.87,3.58,71.0,3.6,42.2,3,45,1.71,3.91,No
+EMP-0488,28,Male,Engineering,Senior Software Engineer,217900,7.0,49.6,8.8,5.0,4.14,97.6,3.9,39.7,2,39,5.0,3.69,No
+EMP-0489,42,Male,Sales & GTM,Account Executive,163100,3.4,47.5,5.8,4.47,2.61,90.2,5.4,38.7,2,48,3.13,4.91,No
+EMP-0490,42,Male,Sales & GTM,Account Executive,172000,4.9,48.1,7.0,4.13,2.64,75.1,6.7,69.6,8,37,3.63,3.16,No
+EMP-0491,57,Female,Customer Support,Escalation Engineer,160200,9.3,43.6,4.7,2.93,2.58,76.5,4.7,43.9,2,31,2.11,3.24,No
+EMP-0492,32,Male,Sales & GTM,Sales Engineer,187700,9.7,50.2,10.6,3.85,3.17,62.8,4.9,51.6,3,0,4.18,3.17,No
+EMP-0493,32,Male,Sales & GTM,Account Executive,183900,4.1,46.4,3.4,2.58,3.45,67.5,4.2,38.8,0,67,3.37,4.61,No
+EMP-0494,42,Male,Security Research,Threat Researcher,158600,2.4,53.4,13.3,2.84,1.64,50.0,6.8,76.3,7,47,3.28,3.25,No
+EMP-0495,42,Male,Product Management,Senior Product Manager,207600,4.1,43.0,5.6,3.89,3.53,47.9,4.7,43.5,2,15,1.76,2.68,No
+EMP-0496,31,Male,Sales & GTM,Sales Engineer,160300,4.3,47.9,7.7,4.22,3.3,71.3,5.4,36.9,0,51,3.39,3.77,No
+EMP-0497,32,Male,Cloud & Infrastructure,SRE,176000,2.4,42.4,2.7,3.99,5.0,94.3,4.8,26.0,3,30,4.08,2.53,No
+EMP-0498,40,Male,Sales & GTM,Account Executive,134100,2.6,41.8,4.2,5.0,5.0,79.6,3.0,39.7,2,37,3.13,3.72,No
+EMP-0499,29,Female,Security Research,Security Analyst,137800,8.0,40.9,2.9,4.1,4.65,100.0,3.4,28.9,1,31,4.33,3.57,Yes
+EMP-0500,32,Male,Sales & GTM,Regional Sales Manager,233000,6.1,49.6,11.9,3.32,2.75,91.4,6.1,41.7,3,49,4.29,3.08,No
+EMP-0501,36,Male,Customer Support,Technical Account Manager,123600,3.6,49.8,5.7,2.89,3.66,87.7,7.6,71.6,2,31,2.77,3.75,No
+EMP-0502,44,Non-Binary,Finance & Operations,FP&A Analyst,117600,1.9,35.9,3.5,3.41,4.61,94.4,2.5,11.2,1,17,4.82,1.94,No
+EMP-0503,31,Female,Finance & Operations,Financial Analyst,99800,2.7,33.7,1.7,4.08,4.21,97.3,4.7,41.3,2,60,3.5,3.39,No
+EMP-0504,22,Male,Cloud & Infrastructure,Platform Engineer,140000,1.0,48.8,13.6,3.32,2.38,65.4,5.6,67.0,5,36,3.4,2.84,Yes
+EMP-0505,22,Male,Sales & GTM,Account Executive,142600,1.0,47.4,6.7,4.18,3.13,80.1,6.1,56.0,3,48,3.41,5.0,No
+EMP-0506,25,Male,Product Management,Product Manager,165700,2.5,48.8,6.4,3.39,3.27,67.6,5.0,67.3,5,53,3.46,3.39,No
+EMP-0507,25,Male,Security Research,Security Analyst,118600,4.0,48.2,8.8,2.6,3.32,51.4,5.4,51.1,4,28,1.09,2.73,No
+EMP-0508,34,Male,Product Management,Senior Product Manager,240500,7.0,53.6,13.7,1.78,3.0,47.3,7.4,79.2,3,28,3.25,2.02,No
+EMP-0509,26,Female,Cloud & Infrastructure,Platform Engineer,140300,5.0,33.2,1.7,3.92,5.0,76.7,6.3,55.5,2,52,2.2,4.4,No
+EMP-0510,30,Male,Engineering,Software Engineer,144700,3.3,46.7,9.1,4.23,4.19,77.9,3.9,25.1,1,15,4.76,2.94,No
+EMP-0511,29,Female,Engineering,DevOps Engineer,130900,2.3,39.5,0.5,3.63,4.94,66.9,2.8,9.0,4,41,4.72,2.55,No
+EMP-0512,32,Female,Product Management,Senior Product Manager,187300,1.7,52.7,12.9,3.73,2.73,77.3,5.2,49.3,4,31,4.13,3.55,No
+EMP-0513,46,Male,Engineering,Software Engineer,141300,9.1,50.7,12.2,3.13,2.15,57.2,5.4,64.5,3,57,3.17,3.76,No
+EMP-0514,41,Male,Security Research,Security Analyst,131600,5.2,48.4,8.6,4.22,2.66,68.3,5.9,38.8,4,53,2.47,3.81,No
+EMP-0515,36,Male,Security Research,Threat Researcher,160400,3.4,55.9,15.9,1.99,1.75,46.0,8.5,92.0,8,48,2.77,3.27,Yes
+EMP-0516,32,Female,Engineering,Senior Software Engineer,197000,6.4,36.9,2.4,4.5,2.86,86.1,3.2,10.3,0,16,5.0,3.38,No
+EMP-0517,32,Female,Security Research,Threat Researcher,178800,8.2,44.9,7.6,2.57,2.7,65.7,6.0,74.5,5,40,2.74,3.41,Yes
+EMP-0518,38,Non-Binary,Customer Support,Escalation Engineer,157000,2.6,43.5,5.9,3.16,4.42,58.2,3.4,46.9,1,24,1.31,3.55,No
+EMP-0519,40,Female,Engineering,Senior Software Engineer,154000,5.1,42.4,2.7,4.57,4.48,92.6,3.0,42.8,4,43,4.25,3.62,No
+EMP-0520,28,Female,Product Management,Product Manager,156600,5.2,53.2,10.2,3.68,2.92,76.9,7.3,64.3,6,9,4.68,4.21,No
+EMP-0521,36,Female,Product Management,Product Manager,191300,10.4,45.4,5.7,4.59,4.27,86.8,2.4,16.9,4,16,4.82,3.21,No
+EMP-0522,22,Male,Security Research,Threat Researcher,157500,1.0,46.6,5.9,3.56,2.34,72.9,5.5,39.6,4,57,4.21,2.53,No
+EMP-0523,37,Male,Engineering,Senior Software Engineer,160700,2.2,44.3,4.7,3.74,4.22,63.5,4.9,37.9,5,47,4.4,3.12,No
+EMP-0524,42,Male,Sales & GTM,Account Executive,165800,5.5,43.0,2.5,4.87,4.89,88.8,3.2,21.0,1,39,3.37,3.91,No
+EMP-0525,33,Male,Engineering,Staff Engineer,265300,6.7,52.9,13.5,2.12,2.21,44.7,8.9,99.7,14,19,1.61,1.66,Yes
+EMP-0526,50,Female,Security Research,Vulnerability Engineer,147200,4.8,41.3,0.1,3.29,2.93,76.6,2.5,19.9,2,16,3.35,1.68,No
+EMP-0527,28,Female,People & HR,Talent Specialist,100200,7.0,44.9,3.3,4.01,3.66,61.6,5.5,62.2,4,48,4.02,4.04,No
+EMP-0528,37,Male,People & HR,Talent Specialist,118500,3.4,38.2,2.7,4.49,5.0,67.6,3.4,38.0,0,42,3.38,4.59,No
+EMP-0529,35,Female,Customer Support,Technical Account Manager,139500,4.9,43.9,2.9,3.72,4.02,62.6,5.1,36.7,2,60,3.16,2.14,No
+EMP-0530,35,Female,Security Research,Vulnerability Engineer,152500,1.4,55.0,15.6,2.48,1.24,61.5,10.0,100.0,7,39,2.51,3.34,No
+EMP-0531,35,Female,Customer Support,Escalation Engineer,123700,2.1,49.3,11.5,3.54,4.56,67.0,6.2,44.4,4,40,2.46,2.9,No
+EMP-0532,36,Female,Customer Support,Support Engineer,102500,2.6,36.1,2.2,3.93,3.78,73.6,2.8,25.3,2,18,4.88,3.02,No
+EMP-0533,42,Male,Security Research,Security Analyst,140300,3.8,53.3,15.3,2.7,2.8,53.7,9.5,60.5,7,37,4.92,3.52,Yes
+EMP-0534,47,Male,Sales & GTM,Sales Engineer,122300,1.6,47.8,8.9,1.58,2.55,34.6,9.4,99.7,7,38,3.33,2.11,Yes
+EMP-0535,35,Female,Engineering,Staff Engineer,220100,6.3,48.0,9.8,2.33,2.56,52.7,5.5,39.5,2,30,3.61,2.27,No
+EMP-0536,42,Male,Engineering,Senior Software Engineer,164100,2.4,60.3,23.2,3.32,1.19,65.5,10.0,81.6,3,32,2.54,2.98,No
+EMP-0537,30,Male,Sales & GTM,Sales Engineer,192600,9.0,50.2,11.5,2.08,3.59,67.4,8.2,60.3,4,46,3.88,3.06,No
+EMP-0538,42,Male,Engineering,Staff Engineer,223100,2.5,39.9,0.0,5.0,5.0,75.5,2.7,25.9,1,61,4.87,2.26,No
+EMP-0539,29,Male,Engineering,DevOps Engineer,137100,4.6,37.5,0.0,2.93,3.85,68.2,5.0,53.8,1,47,2.08,3.94,No
+EMP-0540,44,Male,Product Management,Senior Product Manager,194600,4.2,44.4,6.2,4.23,3.06,79.7,6.4,50.0,8,58,3.8,2.88,No
+EMP-0541,54,Male,People & HR,HR Business Partner,121600,2.0,41.7,1.2,2.77,4.61,55.9,2.3,35.1,6,49,3.95,2.88,No
+EMP-0542,34,Female,Sales & GTM,Regional Sales Manager,203300,3.8,51.3,14.7,3.37,3.23,65.8,8.0,65.8,6,60,3.78,3.5,No
+EMP-0543,22,Female,Product Management,Senior Product Manager,182600,1.0,48.7,9.2,4.97,3.75,87.9,5.4,43.1,3,31,4.8,3.14,No
+EMP-0544,31,Female,People & HR,HR Business Partner,139800,7.6,48.6,9.3,4.93,3.82,88.8,3.1,46.4,3,41,5.0,3.95,No
+EMP-0545,46,Male,Engineering,Senior Software Engineer,233700,5.6,34.7,2.5,3.84,4.18,56.1,2.4,22.7,2,34,3.18,2.43,No
+EMP-0546,40,Female,Cloud & Infrastructure,SRE,131200,6.3,49.6,9.9,2.09,3.34,58.5,5.4,45.7,1,44,3.93,2.01,No
+EMP-0547,38,Female,Cloud & Infrastructure,SRE,198600,7.5,38.5,0.9,3.01,4.24,71.5,5.1,43.2,4,52,3.43,2.95,No
+EMP-0548,44,Male,Engineering,Senior Software Engineer,173100,6.3,37.9,2.1,4.71,4.97,91.7,5.0,39.3,2,44,2.84,3.3,No
+EMP-0549,39,Female,Customer Support,Support Engineer,113500,5.1,46.9,5.0,3.22,5.0,58.1,6.2,43.6,2,50,3.55,2.16,Yes
+EMP-0550,45,Female,Cloud & Infrastructure,Platform Engineer,154100,2.6,44.5,4.6,3.47,4.02,60.2,5.4,52.2,6,26,3.93,2.03,No
+EMP-0551,43,Female,Cloud & Infrastructure,SRE,195900,4.8,49.3,11.3,3.64,3.12,66.7,7.3,58.4,4,56,3.54,3.41,No
+EMP-0552,48,Male,Engineering,Senior Software Engineer,131600,2.2,45.1,5.8,2.26,3.66,56.1,6.0,56.4,4,54,2.63,2.58,No
+EMP-0553,38,Female,Engineering,Senior Software Engineer,162200,4.0,47.2,10.3,3.01,2.71,55.9,7.2,69.5,5,46,2.98,1.97,Yes
+EMP-0554,43,Female,Finance & Operations,Financial Analyst,111700,3.6,42.9,0.8,3.64,4.55,79.7,4.4,35.2,2,48,3.08,4.1,No
+EMP-0555,33,Female,Engineering,Senior Software Engineer,176900,3.8,38.7,0.0,4.14,4.54,59.8,1.7,37.3,3,50,2.66,2.69,No
+EMP-0556,31,Male,Engineering,Software Engineer,111100,1.6,46.3,8.2,3.41,3.21,75.9,4.7,50.4,4,32,3.64,4.26,No
+EMP-0557,49,Non-Binary,Security Research,Threat Researcher,148300,0.4,48.0,10.1,2.85,3.96,59.5,4.6,42.8,5,45,3.69,3.28,No
+EMP-0558,37,Male,Cloud & Infrastructure,Cloud Architect,220600,3.2,46.0,6.3,3.68,3.78,71.3,6.8,54.1,4,47,4.19,3.51,No
+EMP-0559,42,Male,Sales & GTM,Regional Sales Manager,244600,8.7,50.9,12.2,3.09,2.04,68.9,10.0,95.1,6,19,2.6,3.01,Yes
+EMP-0560,37,Male,Cloud & Infrastructure,Platform Engineer,158600,4.5,42.1,4.0,3.69,4.09,49.6,1.6,34.4,6,38,2.87,1.0,No
+EMP-0561,31,Prefer not to say,Engineering,DevOps Engineer,150000,8.3,32.2,0.0,4.03,4.93,73.8,5.0,33.6,4,16,4.7,2.2,No
+EMP-0562,36,Male,Security Research,Threat Researcher,183000,2.2,46.8,6.2,4.23,4.17,65.0,5.7,25.2,7,34,3.19,3.14,No
+EMP-0563,47,Male,Product Management,Product Manager,164500,3.1,49.0,9.9,3.37,3.79,74.2,7.5,29.8,6,43,3.43,3.57,No
+EMP-0564,40,Male,Sales & GTM,Account Executive,193900,16.0,45.7,7.8,3.02,3.39,63.6,6.8,71.8,4,21,3.18,1.48,No
+EMP-0565,22,Male,Sales & GTM,Sales Engineer,137500,1.0,54.6,13.2,2.69,2.5,61.0,9.9,83.2,3,42,4.29,3.2,No
+EMP-0566,34,Male,Customer Support,Escalation Engineer,125600,6.2,34.5,0.3,4.54,4.65,80.3,3.6,19.8,0,37,4.31,2.26,No
+EMP-0567,50,Female,Customer Support,Support Engineer,103800,6.2,42.0,2.2,4.5,4.53,96.9,2.1,24.3,1,29,4.26,3.45,No
+EMP-0568,34,Female,Engineering,Software Engineer,134200,5.7,40.5,1.8,3.58,4.53,71.7,3.7,51.4,4,50,3.4,3.23,No
+EMP-0569,22,Male,Security Research,Security Analyst,129000,1.0,51.2,11.8,2.03,2.96,57.0,8.3,91.7,5,32,2.59,3.9,Yes
+EMP-0570,51,Male,Sales & GTM,Sales Engineer,173600,2.3,49.1,8.8,4.98,3.55,94.5,5.5,49.6,3,83,4.97,4.19,No
+EMP-0571,41,Male,Security Research,Threat Researcher,177100,3.3,48.7,11.4,3.35,4.0,44.8,7.2,45.6,2,41,4.06,3.65,No
+EMP-0572,35,Male,Product Management,Product Manager,173700,0.4,46.2,5.9,3.62,3.0,71.4,5.6,41.1,7,26,3.02,4.01,No
+EMP-0573,32,Male,Cloud & Infrastructure,Platform Engineer,168300,10.6,37.6,0.1,5.0,5.0,81.3,1.9,0.0,3,24,4.57,2.85,No
+EMP-0574,44,Male,Customer Support,Escalation Engineer,157800,6.2,62.0,19.9,3.68,2.2,58.0,8.6,88.9,8,68,2.86,5.0,No
+EMP-0575,31,Female,Product Management,Senior Product Manager,185300,2.6,41.9,1.3,5.0,3.59,96.4,3.3,34.7,2,29,4.6,2.18,No
+EMP-0576,45,Female,Cloud & Infrastructure,Platform Engineer,136700,2.3,53.7,15.2,3.01,3.01,58.5,7.7,79.7,4,17,4.62,2.79,Yes
+EMP-0577,40,Male,Finance & Operations,Operations Manager,165700,8.8,43.2,4.3,4.87,4.25,99.7,1.6,29.0,2,59,2.68,3.99,No
+EMP-0578,38,Male,Sales & GTM,Sales Engineer,163400,2.5,50.7,12.3,3.65,2.79,58.8,6.1,55.2,5,38,3.82,3.91,No
+EMP-0579,37,Prefer not to say,Product Management,Product Manager,182200,2.6,46.0,7.5,4.28,2.6,71.7,2.8,28.6,4,54,4.07,3.68,No
+EMP-0580,34,Male,Security Research,Vulnerability Engineer,146800,1.9,44.4,8.5,5.0,3.2,98.8,4.5,25.7,3,59,5.0,3.84,No
+EMP-0581,44,Male,Cloud & Infrastructure,SRE,169900,7.0,58.7,18.0,1.98,2.33,37.7,10.0,90.2,5,36,2.73,1.4,No
+EMP-0582,28,Female,Sales & GTM,Regional Sales Manager,232800,7.0,49.2,7.0,4.33,2.33,89.9,4.6,30.7,3,86,4.55,4.63,No
+EMP-0583,22,Male,Engineering,Staff Engineer,272500,1.0,44.4,3.2,3.06,2.8,59.2,6.3,72.1,4,13,3.39,3.07,No
+EMP-0584,41,Female,Cloud & Infrastructure,Platform Engineer,179400,8.2,36.1,0.0,4.08,4.57,73.9,7.9,32.3,3,33,2.3,4.3,No
+EMP-0585,41,Male,Finance & Operations,FP&A Analyst,135300,5.4,35.6,0.0,2.9,4.28,57.9,5.1,35.0,1,28,3.36,1.46,Yes
+EMP-0586,39,Non-Binary,Sales & GTM,Regional Sales Manager,176300,1.8,47.4,8.2,4.01,2.86,77.4,6.7,33.0,10,79,3.33,3.48,No
+EMP-0587,39,Female,Engineering,Senior Software Engineer,178100,10.1,38.9,2.7,2.21,3.66,59.2,5.7,54.5,5,67,2.47,2.67,Yes
+EMP-0588,33,Male,Security Research,Threat Researcher,181300,1.9,38.5,3.2,4.46,3.23,97.3,2.5,27.2,2,64,3.6,3.75,No
+EMP-0589,42,Female,Engineering,Software Engineer,132000,3.8,43.6,5.1,3.95,4.34,79.7,2.2,18.9,8,30,4.19,3.53,No
+EMP-0590,35,Female,Engineering,Staff Engineer,255800,3.7,44.1,8.3,4.33,3.06,74.6,5.7,37.3,4,32,3.58,3.57,No
+EMP-0591,32,Female,Finance & Operations,FP&A Analyst,114100,3.2,38.3,0.0,3.36,3.94,61.0,3.9,33.0,2,23,3.0,2.32,No
+EMP-0592,33,Female,Cloud & Infrastructure,Platform Engineer,153300,0.8,52.5,10.3,2.69,3.13,73.1,8.7,64.1,6,28,3.23,3.2,No
+EMP-0593,52,Non-Binary,Security Research,Vulnerability Engineer,197300,13.9,41.9,4.3,3.57,3.76,76.8,4.1,35.7,2,64,3.33,2.93,No
+EMP-0594,22,Male,Sales & GTM,Account Executive,149900,0.9,45.8,3.3,3.07,3.26,45.4,5.7,69.4,5,40,3.51,3.69,No
+EMP-0595,40,Male,Engineering,Senior Software Engineer,170000,10.5,42.0,1.3,4.54,2.89,66.1,4.6,35.4,1,43,4.32,4.03,No
+EMP-0596,22,Male,Security Research,Vulnerability Engineer,152900,1.0,49.6,11.1,2.81,3.38,53.7,6.6,65.4,4,54,3.56,3.38,Yes
+EMP-0597,35,Female,Customer Support,Technical Account Manager,127500,2.8,38.9,0.4,2.94,4.11,61.2,4.3,33.4,11,9,2.12,2.13,Yes
+EMP-0598,32,Female,Sales & GTM,Account Executive,182900,9.9,35.3,0.3,4.12,3.93,76.8,2.8,17.1,1,42,2.85,3.27,No
+EMP-0599,22,Male,People & HR,HR Business Partner,96400,1.0,32.6,0.0,5.0,3.76,95.9,3.4,23.0,5,32,3.64,5.0,No
+EMP-0600,39,Female,Sales & GTM,Account Executive,145700,1.4,43.9,4.5,4.3,4.03,77.9,5.0,63.2,6,44,4.29,4.7,No
+EMP-0601,32,Male,Cloud & Infrastructure,Platform Engineer,143100,1.4,41.3,3.6,3.62,4.63,84.2,3.2,21.6,2,21,4.46,1.0,No
+EMP-0602,22,Female,Customer Support,Support Engineer,91700,1.0,43.0,3.6,4.15,4.33,88.5,5.2,36.0,3,31,4.82,3.31,No
+EMP-0603,42,Male,Finance & Operations,Financial Analyst,100800,1.9,52.9,12.1,2.19,4.03,62.6,7.8,55.5,5,49,3.58,4.07,No
+EMP-0604,47,Male,Customer Support,Support Engineer,122900,6.0,42.7,1.2,3.14,4.71,87.9,5.1,2.1,4,44,3.96,3.09,No
+EMP-0605,48,Female,People & HR,Talent Specialist,144800,6.4,39.5,0.0,3.38,3.99,52.5,2.1,18.0,1,36,2.26,2.84,Yes
+EMP-0606,38,Female,Product Management,Product Manager,150000,2.4,42.5,3.8,3.53,4.56,66.4,4.2,59.8,4,46,3.77,3.02,No
+EMP-0607,36,Non-Binary,Finance & Operations,FP&A Analyst,96800,2.9,33.9,1.2,2.81,4.21,66.2,2.2,35.9,2,30,2.55,3.74,No
+EMP-0608,46,Female,Engineering,Senior Software Engineer,192000,5.4,40.4,0.0,4.29,4.3,76.4,3.9,45.7,7,47,3.32,2.24,No
+EMP-0609,49,Male,Customer Support,Technical Account Manager,115300,2.3,50.1,6.9,4.7,4.58,75.4,4.1,22.7,2,43,5.0,4.3,No
+EMP-0610,45,Male,Cloud & Infrastructure,Platform Engineer,143700,4.5,42.8,4.1,3.45,3.31,71.5,6.8,23.4,1,33,3.62,3.2,No
+EMP-0611,28,Female,Sales & GTM,Account Executive,162400,7.0,45.2,4.3,2.57,3.56,61.1,6.8,43.5,3,24,2.6,2.41,No
+EMP-0612,37,Male,Sales & GTM,Sales Engineer,165600,5.6,40.8,2.6,4.28,5.0,85.2,5.6,37.3,6,42,3.68,4.24,No
+EMP-0613,39,Male,People & HR,Talent Specialist,97400,3.2,48.3,7.6,3.07,3.49,68.6,7.0,60.2,3,64,3.06,1.89,No
+EMP-0614,22,Female,People & HR,HR Business Partner,111400,1.0,47.4,6.3,2.86,3.04,66.3,5.2,52.2,6,38,2.68,2.76,No
+EMP-0615,39,Male,Security Research,Security Analyst,124600,7.3,47.1,8.0,3.87,2.57,76.6,5.3,39.3,2,20,5.0,2.72,No
+EMP-0616,54,Female,Customer Support,Technical Account Manager,101500,1.9,54.2,18.8,2.47,1.0,67.0,10.0,100.0,9,65,4.22,5.0,No
+EMP-0617,41,Female,Customer Support,Technical Account Manager,139400,2.2,44.3,6.2,3.91,5.0,72.3,4.6,28.0,1,31,3.61,2.65,Yes
+EMP-0618,48,Male,Security Research,Security Analyst,112100,1.0,54.0,14.8,3.27,2.71,56.3,6.3,68.5,0,36,3.0,1.35,Yes
+EMP-0619,37,Prefer not to say,Engineering,Senior Software Engineer,236700,5.3,41.4,2.6,4.31,3.59,79.5,6.1,45.2,4,29,3.11,2.74,No
+EMP-0620,35,Female,Engineering,Software Engineer,101300,0.7,32.0,0.0,5.0,5.0,92.8,2.9,7.9,4,64,4.69,3.65,No
+EMP-0621,39,Female,Customer Support,Support Engineer,136700,14.8,39.7,0.0,3.78,3.69,79.8,6.4,31.5,5,34,3.58,3.76,No
+EMP-0622,29,Male,Cloud & Infrastructure,Platform Engineer,152400,3.5,45.3,1.6,3.12,3.05,71.5,6.4,52.0,5,72,1.0,5.0,No
+EMP-0623,28,Male,People & HR,HR Business Partner,144600,7.0,37.8,3.5,4.42,3.97,93.1,2.8,42.8,4,31,5.0,4.47,No
+EMP-0624,46,Female,Cloud & Infrastructure,SRE,169600,3.3,42.4,5.6,2.17,2.87,67.0,7.5,75.1,4,37,3.52,3.42,Yes
+EMP-0625,47,Female,People & HR,HR Business Partner,132500,5.3,33.1,1.3,2.96,2.96,88.0,1.2,37.6,2,60,3.79,2.47,No
+EMP-0626,27,Male,Cloud & Infrastructure,SRE,168500,3.9,42.6,3.4,4.18,3.02,93.1,3.9,24.4,4,51,4.28,4.68,No
+EMP-0627,43,Female,Product Management,Product Manager,162100,4.4,57.3,15.3,3.33,3.17,64.1,6.6,45.4,3,76,3.8,2.93,Yes
+EMP-0628,35,Female,Engineering,DevOps Engineer,167500,9.2,54.8,15.0,4.21,1.96,74.5,4.9,68.2,3,34,4.01,2.61,No
+EMP-0629,38,Female,Sales & GTM,Regional Sales Manager,219500,12.1,45.7,9.3,4.15,3.72,70.5,7.4,66.6,2,43,2.97,2.76,No
+EMP-0630,39,Male,Product Management,Senior Product Manager,220600,11.5,41.6,2.4,3.2,4.52,66.9,3.5,35.3,2,66,2.36,2.04,No
+EMP-0631,44,Male,Finance & Operations,Operations Manager,183700,20.0,35.6,0.0,4.45,4.53,93.6,4.1,20.5,3,14,3.7,2.56,No
+EMP-0632,36,Male,Product Management,Senior Product Manager,171100,2.5,39.5,0.0,4.03,4.42,68.9,3.6,4.9,6,14,4.62,3.04,No
+EMP-0633,47,Male,Engineering,Software Engineer,143100,5.6,37.4,2.9,4.17,4.25,88.0,4.9,46.5,4,32,2.82,3.89,No
+EMP-0634,38,Male,Security Research,Threat Researcher,145600,2.5,55.7,16.2,3.05,1.93,70.1,8.4,94.6,5,53,2.71,2.91,Yes
+EMP-0635,41,Prefer not to say,Engineering,Software Engineer,141900,9.0,41.2,0.0,5.0,5.0,93.3,2.1,1.7,2,10,4.41,2.07,No
+EMP-0636,29,Male,Engineering,Staff Engineer,221600,2.0,46.9,5.9,3.3,4.79,69.5,5.3,33.0,2,44,2.99,1.84,No
+EMP-0637,53,Male,Customer Support,Support Engineer,127900,9.3,54.1,12.5,3.61,3.64,58.9,9.0,83.3,8,50,2.97,3.37,No
+EMP-0638,39,Male,Customer Support,Support Engineer,107200,4.9,44.8,5.2,1.73,2.07,53.8,6.3,56.2,6,74,3.0,3.31,Yes
+EMP-0639,41,Female,Customer Support,Support Engineer,127100,4.0,47.3,8.3,4.0,3.03,72.1,5.5,70.0,6,56,3.26,2.76,Yes
+EMP-0640,22,Male,Finance & Operations,Operations Manager,147900,1.0,35.0,0.0,3.64,4.14,74.4,1.8,23.3,14,45,2.13,2.84,No
+EMP-0641,29,Male,Customer Support,Support Engineer,134600,1.7,44.8,6.7,3.42,3.84,74.6,6.1,45.9,4,65,2.86,3.59,No
+EMP-0642,46,Female,Product Management,Senior Product Manager,203700,1.8,47.0,7.7,2.54,2.24,71.4,5.4,57.0,2,56,3.6,4.47,Yes
+EMP-0643,38,Male,Engineering,Staff Engineer,234600,5.0,51.0,13.4,2.77,1.65,66.2,7.6,69.6,7,30,3.56,2.56,No
+EMP-0644,22,Female,Engineering,DevOps Engineer,115600,1.0,40.6,0.6,5.0,5.0,94.7,2.8,26.3,3,23,4.36,3.33,No
+EMP-0645,44,Female,Sales & GTM,Sales Engineer,157600,2.6,41.1,6.9,4.19,3.83,73.5,3.9,41.7,2,36,4.89,4.09,No
+EMP-0646,31,Male,Product Management,Senior Product Manager,172900,3.5,37.6,0.0,4.51,3.68,88.5,3.6,35.5,0,37,4.69,2.57,No
+EMP-0647,47,Female,Engineering,Software Engineer,135100,5.9,44.2,3.3,3.65,3.24,90.9,5.6,44.4,4,44,4.15,3.24,No
+EMP-0648,35,Male,Sales & GTM,Sales Engineer,157100,2.3,43.9,2.8,4.03,4.13,72.2,7.7,43.3,1,7,3.2,3.22,No
+EMP-0649,37,Male,Customer Support,Support Engineer,93700,0.9,41.6,1.8,2.92,3.37,72.4,6.1,49.3,4,32,2.79,2.1,No
+EMP-0650,45,Male,Engineering,DevOps Engineer,165300,10.9,44.8,2.5,2.95,4.03,57.2,7.0,44.2,3,42,3.39,3.3,No
+EMP-0651,28,Female,Cloud & Infrastructure,SRE,149200,5.2,38.2,1.1,4.11,3.78,76.0,2.6,40.4,2,50,3.86,3.28,No
+EMP-0652,27,Female,Finance & Operations,FP&A Analyst,127700,3.0,39.3,0.0,5.0,3.28,82.1,1.0,24.8,4,70,4.16,3.74,No
+EMP-0653,34,Female,Customer Support,Support Engineer,119200,2.5,38.9,0.9,4.18,5.0,90.0,3.5,20.5,2,39,3.84,2.21,No
+EMP-0654,42,Female,Engineering,Software Engineer,132000,2.3,41.8,0.1,3.62,4.44,89.5,5.2,24.0,1,27,3.27,3.26,No
+EMP-0655,25,Non-Binary,Product Management,Product Manager,153700,4.0,47.9,7.9,5.0,3.28,81.5,6.7,64.6,5,18,4.07,4.47,No
+EMP-0656,22,Male,Security Research,Security Analyst,106000,1.0,33.0,1.6,5.0,4.23,100.0,5.3,30.4,5,61,4.4,5.0,No
+EMP-0657,42,Female,Product Management,Product Manager,165300,5.6,38.3,4.5,5.0,5.0,100.0,1.0,8.7,2,33,4.15,4.38,No
+EMP-0658,31,Male,Security Research,Security Analyst,129400,5.6,49.2,8.0,3.1,3.67,55.5,8.1,78.9,4,50,3.3,2.21,No
+EMP-0659,32,Female,Sales & GTM,Regional Sales Manager,243100,7.1,38.1,0.3,4.64,5.0,81.6,4.2,20.3,3,65,2.62,3.62,No
+EMP-0660,22,Female,Cloud & Infrastructure,Platform Engineer,117100,1.0,41.3,0.7,3.97,3.58,79.3,2.4,23.9,7,14,2.63,2.82,No
+EMP-0661,30,Female,Security Research,Vulnerability Engineer,173500,9.0,50.9,10.0,1.66,2.93,41.6,8.3,72.0,5,51,2.75,3.44,No
+EMP-0662,35,Male,Finance & Operations,Financial Analyst,134400,7.2,39.0,0.0,4.19,4.73,81.6,3.1,5.4,1,58,3.68,2.55,No
+EMP-0663,43,Male,Engineering,Software Engineer,148300,3.1,47.2,9.2,2.94,3.05,79.0,6.6,61.1,4,50,3.82,1.74,No
+EMP-0664,29,Female,Engineering,DevOps Engineer,149000,2.4,37.0,0.0,2.94,4.08,57.2,5.4,34.4,1,6,2.17,2.95,No
+EMP-0665,49,Male,Security Research,Security Analyst,127900,3.9,38.8,4.4,3.4,3.62,78.3,5.4,39.2,2,31,2.9,3.89,No
+EMP-0666,30,Male,Customer Support,Support Engineer,102900,3.1,43.7,5.0,2.96,4.11,76.0,2.9,24.8,2,22,3.52,3.5,No
+EMP-0667,30,Male,Product Management,Senior Product Manager,193500,2.1,43.0,1.9,2.37,2.87,59.0,4.8,41.9,1,51,2.64,3.6,No
+EMP-0668,48,Female,People & HR,Talent Specialist,90100,4.5,34.9,0.0,5.0,4.97,93.0,1.0,0.0,1,49,3.86,3.44,No
+EMP-0669,37,Female,Security Research,Security Analyst,129800,3.5,41.9,1.1,3.94,4.27,90.1,5.4,39.6,1,0,3.07,3.61,No
+EMP-0670,31,Male,Cloud & Infrastructure,SRE,193500,10.0,44.0,6.0,1.82,3.42,58.5,7.6,62.7,2,38,2.75,3.64,No
+EMP-0671,34,Female,Engineering,DevOps Engineer,146300,3.1,41.3,0.0,3.77,4.55,82.3,1.9,19.1,3,53,3.42,3.01,No
+EMP-0672,47,Male,Sales & GTM,Account Executive,157800,2.4,47.9,6.2,4.2,3.25,85.7,5.0,69.2,4,44,3.66,3.32,No
+EMP-0673,48,Male,People & HR,HR Business Partner,134800,4.3,40.2,0.0,3.93,3.66,76.6,2.4,24.4,0,51,2.77,4.78,No
+EMP-0674,29,Female,Customer Support,Technical Account Manager,137900,5.1,46.5,8.3,4.27,3.76,62.4,5.5,52.7,7,36,3.11,3.37,No
+EMP-0675,35,Male,Sales & GTM,Regional Sales Manager,218900,5.4,43.8,6.5,4.64,4.22,94.8,5.7,47.5,2,25,3.73,3.29,No
+EMP-0676,36,Non-Binary,Cloud & Infrastructure,SRE,209500,5.3,47.6,10.5,2.46,2.72,57.6,6.2,63.2,2,41,2.71,3.34,No
+EMP-0677,27,Male,Finance & Operations,Financial Analyst,129100,4.4,49.4,10.9,2.41,2.36,57.8,8.0,79.3,3,41,2.06,3.06,Yes
+EMP-0678,35,Male,Cloud & Infrastructure,SRE,172300,4.2,44.4,4.9,2.58,3.3,45.8,7.4,62.6,5,49,2.05,2.87,Yes
+EMP-0679,36,Male,Engineering,Staff Engineer,191500,6.4,38.1,2.0,2.81,3.85,67.0,5.6,47.3,6,53,3.02,3.43,No
+EMP-0680,45,Male,Security Research,Threat Researcher,185700,2.0,52.2,10.9,2.31,3.73,43.0,5.8,53.5,6,40,2.21,2.8,Yes
+EMP-0681,45,Male,Engineering,Software Engineer,156500,2.4,48.4,5.9,2.66,3.58,60.5,7.9,55.1,1,58,3.08,3.12,No
+EMP-0682,33,Male,Engineering,Software Engineer,118600,1.2,49.4,10.7,2.93,3.46,58.9,8.1,60.9,3,32,4.79,2.55,Yes
+EMP-0683,34,Male,Engineering,Software Engineer,136000,2.0,46.1,5.0,2.83,2.68,52.1,8.4,45.6,5,19,2.2,3.35,No
+EMP-0684,41,Female,Cloud & Infrastructure,Platform Engineer,168900,8.4,36.9,0.5,4.86,4.88,77.8,3.2,37.3,4,51,3.12,3.72,No
+EMP-0685,31,Female,Sales & GTM,Account Executive,167800,6.3,44.3,5.1,4.57,3.7,58.7,3.7,52.4,3,42,5.0,3.06,No
+EMP-0686,40,Female,Security Research,Threat Researcher,220100,12.9,43.5,4.5,4.03,3.44,58.0,3.7,36.3,2,40,3.68,1.34,No
+EMP-0687,35,Male,Cloud & Infrastructure,Platform Engineer,159600,11.0,50.6,12.8,3.39,3.4,72.5,5.5,63.3,4,23,3.05,3.67,No
+EMP-0688,28,Male,People & HR,Talent Specialist,119800,6.3,43.5,5.5,4.09,4.06,76.1,4.3,48.5,3,70,3.36,3.35,No
+EMP-0689,28,Male,Customer Support,Support Engineer,100200,4.7,53.7,14.6,2.06,1.0,41.2,10.0,75.9,9,48,3.68,2.38,Yes
+EMP-0690,47,Female,Sales & GTM,Account Executive,150600,4.4,47.8,7.6,3.6,3.6,79.3,7.5,62.4,3,40,4.77,3.93,No
+EMP-0691,34,Male,Security Research,Threat Researcher,170100,0.7,42.9,3.7,4.54,3.89,64.7,4.4,30.3,6,20,2.88,2.02,No
+EMP-0692,49,Male,Finance & Operations,Operations Manager,125000,4.0,49.0,8.6,1.86,2.87,57.1,6.2,89.5,5,63,2.82,4.17,Yes
+EMP-0693,31,Female,Engineering,DevOps Engineer,126300,2.8,55.6,15.9,1.29,2.25,40.1,8.7,86.6,5,23,2.2,3.2,Yes
+EMP-0694,38,Male,Security Research,Threat Researcher,164900,2.1,49.4,14.5,2.73,1.62,46.3,7.0,83.8,5,67,3.42,1.25,No
+EMP-0695,55,Male,Finance & Operations,FP&A Analyst,114900,5.6,35.6,0.9,2.66,2.09,57.5,5.6,52.7,5,32,2.27,3.41,Yes
+EMP-0696,27,Male,Sales & GTM,Regional Sales Manager,203300,3.7,50.0,11.4,2.0,2.22,69.4,8.1,100.0,6,67,2.94,2.89,No
+EMP-0697,22,Female,Customer Support,Technical Account Manager,143500,1.0,51.2,10.6,2.12,2.99,43.7,7.7,65.4,6,36,2.54,2.76,No
+EMP-0698,46,Male,Sales & GTM,Regional Sales Manager,285400,1.9,43.5,5.8,2.95,1.65,63.4,6.4,71.3,3,63,4.24,2.6,No
+EMP-0699,29,Non-Binary,Sales & GTM,Account Executive,167000,7.4,53.3,15.2,3.13,1.89,62.6,9.5,91.2,9,29,2.9,3.11,Yes
+EMP-0700,35,Male,Security Research,Security Analyst,114600,3.0,45.9,7.8,3.64,2.18,56.6,7.3,65.5,7,39,3.67,2.82,No
+EMP-0701,31,Male,Security Research,Threat Researcher,196300,5.4,41.9,2.9,4.06,3.51,47.4,4.1,42.1,0,46,1.97,1.62,No
+EMP-0702,38,Prefer not to say,Security Research,Vulnerability Engineer,173600,3.2,41.9,4.3,3.23,5.0,68.5,5.6,31.6,1,57,3.44,4.37,No
+EMP-0703,28,Female,Engineering,Staff Engineer,212700,0.6,37.5,2.8,2.72,3.89,72.6,4.7,14.4,1,58,2.35,3.03,No
+EMP-0704,34,Male,Finance & Operations,Operations Manager,149400,5.8,39.0,1.1,2.87,4.17,59.0,2.8,42.1,2,30,3.1,2.61,No
+EMP-0705,39,Male,Security Research,Threat Researcher,146300,3.9,53.1,13.5,4.37,3.71,75.3,7.2,46.8,5,38,5.0,2.26,No
+EMP-0706,27,Prefer not to say,Sales & GTM,Regional Sales Manager,178700,1.1,45.7,7.8,4.23,3.7,85.4,6.1,58.5,3,65,4.12,3.93,No
+EMP-0707,30,Female,Product Management,Senior Product Manager,197900,1.7,38.5,0.0,3.64,4.23,59.5,5.0,38.5,0,24,3.3,2.11,No
+EMP-0708,33,Male,Product Management,Senior Product Manager,219400,7.6,47.0,6.4,4.9,4.55,86.5,3.0,34.5,0,51,5.0,3.34,No
+EMP-0709,24,Male,Cloud & Infrastructure,SRE,176200,1.2,44.8,5.3,3.07,3.85,42.9,7.4,66.0,5,35,2.58,2.74,No
+EMP-0710,32,Female,Cloud & Infrastructure,Cloud Architect,243200,3.0,47.4,5.0,3.44,3.98,80.9,5.1,10.3,3,42,4.35,2.79,No
+EMP-0711,36,Male,People & HR,Talent Specialist,138900,13.6,35.3,2.0,3.61,3.95,64.9,2.9,39.3,2,37,2.19,2.13,No
+EMP-0712,32,Female,Customer Support,Escalation Engineer,125400,5.9,48.4,7.4,2.99,3.04,69.3,5.8,50.2,3,26,3.11,2.7,No
+EMP-0713,33,Prefer not to say,Product Management,Senior Product Manager,238500,6.9,47.7,7.5,2.92,3.78,46.7,4.6,62.1,1,37,2.26,3.24,No
+EMP-0714,35,Male,Finance & Operations,FP&A Analyst,134700,3.5,35.9,0.2,4.68,4.26,82.6,1.0,18.6,2,45,3.68,3.46,No
+EMP-0715,30,Female,Product Management,Product Manager,140400,1.0,42.3,3.0,3.46,4.9,55.4,4.9,41.3,2,36,3.45,2.56,No
+EMP-0716,41,Male,Engineering,Senior Software Engineer,189300,4.8,41.0,1.0,3.45,3.37,64.7,7.3,47.7,3,66,3.11,3.17,No
+EMP-0717,47,Female,Sales & GTM,Sales Engineer,189300,1.8,38.4,0.5,4.89,5.0,100.0,1.0,0.0,3,61,4.26,4.03,No
+EMP-0718,32,Male,Engineering,Senior Software Engineer,177900,1.6,38.2,0.5,4.31,4.62,70.8,2.2,14.7,3,39,2.89,1.79,No
+EMP-0719,39,Male,Sales & GTM,Sales Engineer,179500,4.5,49.9,9.7,3.29,2.49,55.5,8.1,45.8,4,29,3.61,3.24,No
+EMP-0720,34,Male,People & HR,HR Business Partner,130700,1.9,46.4,5.7,3.22,4.13,64.1,4.3,29.8,1,24,4.19,2.41,No
+EMP-0721,38,Female,Sales & GTM,Regional Sales Manager,179800,4.1,47.1,9.5,2.67,2.55,37.5,8.4,57.8,2,68,2.07,2.32,Yes
+EMP-0722,48,Female,Cloud & Infrastructure,Cloud Architect,161500,2.5,41.1,0.0,3.96,4.1,64.3,4.1,15.2,0,26,2.72,3.48,No
+EMP-0723,40,Male,Engineering,Senior Software Engineer,157500,4.0,39.7,0.3,4.16,3.97,82.4,3.0,26.1,1,41,3.42,2.77,No
+EMP-0724,22,Male,People & HR,HR Business Partner,120800,1.0,43.7,3.5,4.32,3.93,61.9,3.6,34.6,2,42,4.03,2.18,No
+EMP-0725,39,Male,Engineering,Senior Software Engineer,185200,4.1,38.8,1.3,4.76,5.0,97.2,1.0,6.1,5,42,4.58,4.42,No
+EMP-0726,46,Female,Engineering,DevOps Engineer,180400,10.4,41.3,0.0,4.79,4.54,86.9,2.2,11.0,2,29,3.19,3.97,No
+EMP-0727,34,Female,Security Research,Security Analyst,154700,7.0,49.2,9.0,1.34,2.32,38.0,8.5,66.5,11,20,3.06,1.53,No
+EMP-0728,44,Male,Engineering,Senior Software Engineer,206600,3.8,44.0,4.4,2.73,2.86,56.2,7.4,57.8,3,26,2.63,1.95,No
+EMP-0729,30,Female,Cloud & Infrastructure,Cloud Architect,221600,9.0,43.2,5.6,3.73,4.05,65.8,6.9,38.6,7,32,3.64,3.71,No
+EMP-0730,23,Female,Sales & GTM,Regional Sales Manager,205500,2.0,40.7,1.9,4.7,4.33,86.0,5.0,32.0,3,61,3.08,3.0,No
+EMP-0731,37,Non-Binary,Security Research,Threat Researcher,285800,8.9,47.4,6.0,4.27,2.94,76.5,3.0,18.5,1,47,3.1,4.51,No
+EMP-0732,22,Female,Engineering,Senior Software Engineer,149100,1.0,51.3,11.1,4.13,4.09,69.3,5.6,55.6,8,36,3.3,3.79,No
+EMP-0733,34,Male,Engineering,Senior Software Engineer,166400,1.9,51.3,13.4,2.3,3.54,54.9,8.8,65.2,3,44,3.84,3.51,No
+EMP-0734,46,Female,Security Research,Vulnerability Engineer,169800,4.8,42.3,0.9,2.8,3.52,63.4,7.2,57.3,4,47,2.85,2.35,No
+EMP-0735,22,Male,Engineering,Staff Engineer,168900,1.0,44.3,4.8,2.64,3.08,62.2,7.6,72.0,8,38,2.72,3.68,Yes
+EMP-0736,25,Male,Customer Support,Technical Account Manager,136400,4.0,52.8,13.4,4.41,2.65,43.6,7.4,65.8,2,50,3.68,2.13,No
+EMP-0737,27,Male,Engineering,Software Engineer,155800,6.0,46.9,6.8,2.63,2.67,55.9,5.0,69.0,3,27,1.0,4.4,Yes
+EMP-0738,35,Female,Security Research,Vulnerability Engineer,177400,4.8,44.6,9.8,3.73,4.25,57.3,5.8,25.6,3,62,2.82,3.62,No
+EMP-0739,33,Male,Cloud & Infrastructure,Platform Engineer,173300,7.4,47.5,7.4,3.23,3.88,57.2,6.1,47.5,2,37,2.38,2.5,No
+EMP-0740,47,Male,Cloud & Infrastructure,Platform Engineer,156500,7.3,49.2,10.6,2.63,3.39,61.9,8.5,77.9,4,44,4.38,3.93,No
+EMP-0741,43,Female,Engineering,Software Engineer,144900,2.0,46.9,6.2,3.56,3.91,69.3,5.9,53.5,8,39,3.0,5.0,No
+EMP-0742,40,Female,Engineering,Staff Engineer,235000,0.6,45.4,6.9,3.99,4.06,70.7,5.5,65.9,7,21,2.9,3.06,No
+EMP-0743,37,Female,Finance & Operations,Financial Analyst,147500,1.9,39.5,2.1,4.12,4.28,81.7,3.5,47.2,7,17,3.42,3.73,No
+EMP-0744,39,Non-Binary,Engineering,Staff Engineer,193500,1.8,46.1,5.7,1.99,3.76,45.7,6.1,58.5,5,27,2.87,2.87,No
+EMP-0745,28,Male,Cloud & Infrastructure,Platform Engineer,130800,4.3,42.8,3.3,3.2,4.28,59.4,5.6,40.0,2,51,3.02,3.33,No
+EMP-0746,43,Male,Cloud & Infrastructure,Cloud Architect,177800,4.3,50.2,9.3,3.94,3.49,69.1,5.4,36.7,1,19,3.44,1.92,No
+EMP-0747,26,Male,Security Research,Security Analyst,138600,3.6,33.5,0.0,4.17,3.78,62.8,2.5,19.1,12,16,2.97,3.25,No
+EMP-0748,42,Male,Cloud & Infrastructure,Platform Engineer,164600,5.6,44.7,7.1,3.85,3.04,63.7,7.9,55.5,5,27,3.0,3.29,No
+EMP-0749,45,Male,Product Management,Product Manager,201000,17.5,42.8,2.5,3.57,3.58,88.2,2.4,24.4,2,42,2.55,4.6,No
+EMP-0750,37,Male,Product Management,Senior Product Manager,197600,3.5,48.5,5.0,3.27,2.73,42.0,8.6,56.0,7,28,2.42,1.67,No
+EMP-0751,34,Male,Security Research,Threat Researcher,215500,4.9,52.8,16.4,3.16,1.52,57.0,5.9,74.0,4,38,3.38,3.0,No
+EMP-0752,39,Female,Security Research,Security Analyst,194100,4.1,54.0,13.2,4.78,3.2,71.1,6.8,75.1,3,63,3.59,4.38,No
+EMP-0753,22,Male,Security Research,Threat Researcher,140500,1.0,36.7,0.2,3.29,4.38,79.9,5.5,52.0,5,60,2.12,3.04,Yes
+EMP-0754,38,Male,Cloud & Infrastructure,SRE,150400,6.1,41.0,4.4,2.43,3.2,59.5,4.7,41.0,4,73,4.01,3.1,No
+EMP-0755,35,Female,Customer Support,Support Engineer,100300,3.4,39.2,0.4,4.5,4.3,74.8,1.8,26.8,2,12,3.96,2.52,No
+EMP-0756,35,Male,Engineering,DevOps Engineer,109000,2.2,53.9,14.2,2.66,2.69,48.0,8.1,74.8,6,23,4.2,2.43,Yes
+EMP-0757,41,Female,Security Research,Threat Researcher,152800,2.4,50.7,9.2,2.75,3.28,56.7,6.8,58.3,6,44,3.58,1.64,No
+EMP-0758,35,Prefer not to say,Finance & Operations,Operations Manager,154700,7.6,38.8,0.0,3.05,3.76,72.9,2.8,25.7,5,31,4.01,2.66,No
+EMP-0759,26,Male,Engineering,Staff Engineer,200500,5.0,42.0,2.3,5.0,3.46,79.3,3.1,19.1,15,51,5.0,2.38,No
+EMP-0760,34,Male,Cloud & Infrastructure,SRE,189400,2.9,50.2,11.4,3.07,3.33,70.2,6.9,69.1,3,45,3.1,3.35,No
+EMP-0761,36,Female,Customer Support,Support Engineer,109200,5.6,35.6,1.1,4.03,3.05,70.6,3.9,39.0,1,63,2.43,2.56,No
+EMP-0762,36,Female,Engineering,Staff Engineer,249200,4.1,43.4,3.2,2.68,3.43,62.8,8.9,57.8,8,56,2.07,2.83,Yes
+EMP-0763,37,Female,Engineering,Staff Engineer,255900,5.0,51.4,12.0,3.42,3.03,69.9,6.2,44.6,5,56,4.87,2.85,No
+EMP-0764,44,Female,Engineering,Software Engineer,125600,2.6,38.5,0.0,5.0,4.68,93.5,2.3,13.9,1,34,4.88,3.21,No
+EMP-0765,27,Female,Finance & Operations,FP&A Analyst,108600,1.8,35.9,1.4,3.58,4.38,66.1,2.6,31.8,0,37,2.68,2.78,No
+EMP-0766,37,Female,Engineering,Staff Engineer,203700,3.4,42.5,3.4,3.41,4.96,77.5,6.9,42.1,1,32,2.76,2.32,No
+EMP-0767,46,Prefer not to say,Engineering,Senior Software Engineer,183400,2.1,35.9,4.0,3.07,3.01,71.3,2.2,21.6,4,18,3.1,3.33,No
+EMP-0768,22,Female,Engineering,Software Engineer,129800,1.0,48.1,8.7,3.81,4.18,76.1,5.9,57.9,3,69,4.42,4.19,No
+EMP-0769,37,Female,Engineering,DevOps Engineer,152300,1.3,49.4,8.4,2.79,1.16,48.1,7.3,85.7,2,54,2.28,3.36,Yes
+EMP-0770,31,Male,Sales & GTM,Regional Sales Manager,211900,0.6,48.3,8.8,2.48,3.87,51.8,4.7,30.8,1,33,1.66,2.71,No
+EMP-0771,32,Male,Security Research,Security Analyst,146500,2.9,57.1,17.1,2.83,1.17,63.5,7.7,91.1,3,62,5.0,3.14,No
+EMP-0772,28,Male,Sales & GTM,Sales Engineer,206400,7.0,47.2,8.5,3.34,5.0,71.1,5.9,41.7,5,22,3.6,1.43,No
+EMP-0773,34,Male,Sales & GTM,Account Executive,163800,7.2,51.2,11.8,3.44,2.73,60.2,6.0,59.6,3,11,3.72,3.1,Yes
+EMP-0774,51,Male,Product Management,Senior Product Manager,205000,11.4,43.5,2.0,4.89,4.86,78.8,4.4,39.7,1,55,3.23,2.79,No
+EMP-0775,25,Male,Engineering,Software Engineer,154400,1.9,48.2,6.0,3.16,4.31,61.9,7.8,72.1,4,17,3.77,2.43,No
+EMP-0776,26,Male,Product Management,Product Manager,188500,5.0,37.1,1.0,2.91,3.77,60.0,4.3,52.6,5,35,2.12,2.59,No
+EMP-0777,25,Male,Sales & GTM,Account Executive,147000,3.8,49.4,12.4,4.72,2.58,54.6,5.5,58.0,4,43,2.62,2.89,No
+EMP-0778,50,Male,Engineering,Software Engineer,140000,2.4,41.6,2.3,3.73,3.49,71.2,3.3,16.1,4,52,3.46,4.12,No
+EMP-0779,32,Female,Customer Support,Technical Account Manager,140200,7.9,38.8,2.0,3.39,4.37,56.8,4.3,16.7,6,59,1.38,4.17,No
+EMP-0780,35,Male,Product Management,Senior Product Manager,208200,3.8,39.9,2.3,3.52,3.83,66.2,3.6,43.6,2,46,3.15,2.43,No
+EMP-0781,32,Female,Security Research,Threat Researcher,171200,0.9,43.5,4.6,3.1,3.15,50.8,5.8,66.1,4,48,3.02,2.79,No
+EMP-0782,28,Male,Finance & Operations,Financial Analyst,138700,7.0,33.3,0.0,3.93,4.79,71.4,3.3,14.3,5,26,3.21,2.8,No
+EMP-0783,34,Female,Cloud & Infrastructure,Platform Engineer,136000,5.3,44.2,5.1,3.66,2.99,57.1,8.2,57.6,5,50,2.89,3.96,No
+EMP-0784,56,Female,Sales & GTM,Regional Sales Manager,212300,4.5,47.2,9.9,3.45,2.85,59.8,6.9,56.4,4,18,2.48,3.38,No
+EMP-0785,47,Female,People & HR,HR Business Partner,118000,1.6,32.0,1.5,4.28,4.1,64.1,1.9,18.2,4,67,1.95,3.33,No
+EMP-0786,29,Male,Security Research,Security Analyst,163900,4.9,49.8,11.7,3.75,2.58,72.5,8.9,82.8,4,21,3.45,3.72,No
+EMP-0787,41,Female,Product Management,Product Manager,201000,10.4,51.7,11.5,2.95,2.5,60.5,9.1,78.0,9,33,3.15,2.64,Yes
+EMP-0788,29,Male,Security Research,Threat Researcher,178300,5.2,42.3,2.6,4.16,4.83,77.0,5.0,33.5,2,26,2.16,4.45,No
+EMP-0789,22,Male,Product Management,Senior Product Manager,183200,1.0,41.5,1.9,4.67,3.98,72.0,3.7,58.0,2,30,3.46,3.25,No
+EMP-0790,44,Female,Sales & GTM,Regional Sales Manager,188600,5.5,45.1,5.6,2.51,3.34,40.3,6.7,40.3,4,38,3.08,2.5,No
+EMP-0791,45,Male,Engineering,Senior Software Engineer,148700,5.3,44.5,7.1,4.92,3.41,71.5,5.3,49.4,6,32,2.98,3.05,No
+EMP-0792,44,Female,Cloud & Infrastructure,Cloud Architect,223400,6.8,40.6,0.0,3.8,4.15,67.2,1.6,12.9,1,65,1.53,4.32,No
+EMP-0793,32,Female,Security Research,Vulnerability Engineer,194300,5.2,45.9,6.6,3.24,2.94,69.1,6.7,52.4,2,43,3.91,2.88,Yes
+EMP-0794,34,Male,Engineering,Senior Software Engineer,166300,2.0,47.9,8.4,2.46,3.39,62.4,7.7,68.3,5,38,2.33,4.09,No
+EMP-0795,42,Male,Engineering,Software Engineer,194200,4.3,46.2,4.5,2.67,3.85,61.2,7.3,64.0,5,36,3.43,2.7,No
+EMP-0796,39,Female,Security Research,Vulnerability Engineer,182200,3.4,50.7,12.4,3.21,1.47,69.1,7.2,70.3,5,57,2.64,2.58,Yes
+EMP-0797,32,Male,Engineering,Software Engineer,155800,4.7,40.5,0.0,5.0,5.0,80.3,3.9,17.6,3,59,3.04,3.83,No
+EMP-0798,22,Female,Engineering,DevOps Engineer,174400,1.0,54.0,14.0,3.21,3.91,60.3,7.3,55.8,3,19,4.35,2.48,No
+EMP-0799,36,Male,Customer Support,Technical Account Manager,127300,2.5,52.9,16.6,3.29,2.08,77.8,8.5,64.4,3,34,3.77,3.97,No
+EMP-0800,44,Male,Customer Support,Support Engineer,121100,12.5,45.1,7.4,3.71,2.98,74.2,5.9,55.7,7,50,4.28,3.43,Yes
+EMP-0801,26,Male,Customer Support,Support Engineer,119200,5.0,46.9,8.5,3.87,3.61,66.1,6.1,52.4,4,43,3.6,2.48,No
+EMP-0802,41,Male,Security Research,Vulnerability Engineer,161100,7.2,46.4,7.6,4.65,2.52,93.0,6.6,57.2,4,24,3.67,3.16,No
+EMP-0803,38,Female,Finance & Operations,Financial Analyst,108300,6.6,32.0,0.3,4.29,5.0,76.1,4.3,29.3,3,51,1.95,2.76,No
+EMP-0804,42,Male,Sales & GTM,Account Executive,131000,5.3,37.4,4.0,3.3,3.82,65.8,6.2,45.6,2,29,3.06,3.56,No
+EMP-0805,43,Male,Engineering,Senior Software Engineer,215100,6.0,46.1,8.1,4.82,4.59,76.3,4.2,47.3,1,70,3.18,4.91,No
+EMP-0806,30,Male,Engineering,Staff Engineer,173000,0.2,50.9,10.2,3.91,2.69,83.4,6.4,65.4,1,48,4.42,2.92,No
+EMP-0807,22,Female,Customer Support,Technical Account Manager,136600,1.0,41.9,0.1,3.74,3.97,71.9,4.0,48.6,3,25,2.88,3.72,No
+EMP-0808,31,Male,Engineering,Staff Engineer,209700,2.1,43.8,5.4,3.59,4.73,72.9,3.7,35.7,3,33,3.6,3.27,No
+EMP-0809,43,Male,Cloud & Infrastructure,Cloud Architect,213800,4.0,52.9,13.4,3.1,2.54,67.8,5.3,74.3,4,33,3.55,3.27,No
+EMP-0810,31,Female,People & HR,HR Business Partner,125800,5.3,46.6,4.8,4.72,4.07,93.8,4.2,24.0,5,43,4.48,3.1,No
+EMP-0811,30,Female,Engineering,Senior Software Engineer,170800,8.4,39.6,1.3,4.62,5.0,83.3,4.2,22.9,3,34,3.26,2.45,No
+EMP-0812,22,Male,Engineering,Staff Engineer,191800,1.0,42.6,2.7,4.03,3.76,84.9,4.1,45.2,2,24,4.08,3.54,No
+EMP-0813,50,Male,People & HR,HR Business Partner,124800,3.0,40.9,2.4,3.15,2.89,62.9,4.6,56.8,4,18,2.05,3.0,No
+EMP-0814,42,Female,Sales & GTM,Sales Engineer,181400,3.3,45.8,7.2,3.22,2.15,60.3,7.6,65.4,7,46,1.96,2.45,No
+EMP-0815,42,Male,Engineering,Software Engineer,153200,4.7,38.3,0.0,2.27,4.37,51.0,6.2,38.3,5,50,1.43,4.14,No
+EMP-0816,43,Male,Finance & Operations,Financial Analyst,128500,3.4,49.6,11.3,3.46,3.52,89.1,5.2,46.1,2,43,4.13,3.34,Yes
+EMP-0817,40,Male,Finance & Operations,Operations Manager,137200,6.0,42.9,2.7,5.0,4.89,77.7,1.7,4.4,1,45,4.04,3.05,No
+EMP-0818,33,Male,Sales & GTM,Regional Sales Manager,197700,1.0,51.4,11.3,4.06,2.92,76.6,6.9,76.3,7,37,4.09,4.43,No
+EMP-0819,34,Male,Sales & GTM,Regional Sales Manager,166700,3.7,45.1,4.8,1.68,2.53,28.6,8.9,82.3,9,36,2.75,1.63,Yes
+EMP-0820,32,Male,Security Research,Vulnerability Engineer,198800,11.0,44.8,7.3,3.54,1.78,69.9,5.0,46.2,3,87,2.85,4.27,No
+EMP-0821,57,Male,Engineering,Software Engineer,138900,3.4,38.3,0.1,4.39,5.0,73.2,4.2,12.8,2,56,3.27,2.48,No
+EMP-0822,40,Male,Sales & GTM,Regional Sales Manager,189500,5.5,50.1,13.0,2.14,3.6,63.8,8.3,58.2,6,38,4.56,3.44,No
+EMP-0823,32,Male,Security Research,Threat Researcher,191500,7.5,49.3,12.9,4.29,3.43,84.3,3.1,29.7,0,30,4.77,2.7,No
+EMP-0824,39,Male,Customer Support,Support Engineer,80900,5.4,48.5,7.8,2.95,3.67,54.8,6.6,50.7,3,0,3.99,2.44,No
+EMP-0825,27,Male,Product Management,Senior Product Manager,218300,6.0,37.3,0.0,3.23,3.49,71.7,4.4,48.3,5,64,3.69,4.41,No
+EMP-0826,48,Female,Engineering,DevOps Engineer,169700,4.4,43.5,5.9,4.49,3.46,100.0,4.4,23.3,3,62,4.51,4.88,No
+EMP-0827,30,Male,Sales & GTM,Regional Sales Manager,209200,6.2,48.0,8.0,3.81,4.54,52.7,4.9,67.3,5,32,3.11,3.05,Yes
+EMP-0828,40,Male,Engineering,Software Engineer,152900,4.9,44.4,3.5,3.84,4.22,67.6,4.0,23.0,1,20,3.04,3.55,No
+EMP-0829,44,Male,Finance & Operations,Financial Analyst,113200,9.7,39.9,0.0,3.54,3.76,84.2,3.0,11.8,2,23,3.36,3.23,No
+EMP-0830,39,Male,Security Research,Threat Researcher,153300,3.1,45.4,5.3,2.79,2.57,60.8,5.9,76.7,3,56,2.5,4.77,No
+EMP-0831,36,Male,Sales & GTM,Regional Sales Manager,264000,13.9,45.1,7.9,2.36,3.13,50.1,5.4,69.9,0,30,3.18,1.23,Yes
+EMP-0832,36,Non-Binary,Sales & GTM,Sales Engineer,138300,2.5,40.5,1.4,3.06,3.73,74.7,4.3,38.2,2,54,2.38,3.58,No
+EMP-0833,35,Male,Cloud & Infrastructure,Platform Engineer,167600,11.7,44.3,7.1,4.4,5.0,68.9,6.3,42.7,6,39,4.23,2.5,No
+EMP-0834,31,Female,Customer Support,Technical Account Manager,123100,1.9,38.8,1.4,3.76,4.27,64.2,2.1,25.7,3,46,3.78,1.18,No
+EMP-0835,32,Female,Customer Support,Technical Account Manager,144300,6.4,52.2,12.3,3.51,2.26,64.6,4.9,53.9,3,46,4.53,2.92,No
+EMP-0836,48,Female,Sales & GTM,Regional Sales Manager,235900,4.1,47.1,7.0,2.72,3.07,58.9,8.4,54.9,8,63,1.95,4.88,No
+EMP-0837,35,Female,Customer Support,Escalation Engineer,161100,7.4,50.8,12.4,3.52,3.49,90.2,6.3,23.2,4,5,4.93,2.64,No
+EMP-0838,29,Male,People & HR,Talent Specialist,122700,5.6,42.3,4.3,3.68,2.71,53.6,4.5,37.4,1,25,2.16,3.95,No
+EMP-0839,31,Male,Cloud & Infrastructure,Platform Engineer,161500,7.2,44.6,6.9,3.87,3.67,55.1,5.6,70.0,1,41,2.34,4.28,Yes
+EMP-0840,45,Male,Sales & GTM,Regional Sales Manager,178600,1.9,54.5,14.7,2.76,3.29,38.9,8.4,95.4,6,58,2.8,3.24,No
+EMP-0841,41,Female,Engineering,Senior Software Engineer,174000,1.1,36.6,0.9,3.0,4.76,89.5,2.2,16.3,1,72,4.49,3.36,No
+EMP-0842,40,Male,Product Management,Product Manager,141000,1.6,51.3,12.9,2.21,2.34,46.6,8.0,63.2,6,31,3.6,1.74,Yes
+EMP-0843,33,Female,Sales & GTM,Sales Engineer,121200,1.6,46.8,6.7,2.89,3.05,57.3,4.8,52.6,3,28,3.12,2.62,No
+EMP-0844,40,Non-Binary,Cloud & Infrastructure,Platform Engineer,133400,1.8,42.9,1.6,2.81,2.66,47.8,4.9,52.9,2,14,2.69,4.05,No
+EMP-0845,30,Female,Engineering,Senior Software Engineer,166300,2.7,51.9,11.1,2.92,2.54,54.6,4.5,64.7,3,55,2.21,3.3,No
+EMP-0846,33,Male,Finance & Operations,Financial Analyst,123200,2.7,49.1,9.3,4.17,3.68,91.9,7.1,21.3,3,34,4.43,3.57,Yes
+EMP-0847,43,Female,Cloud & Infrastructure,Platform Engineer,153900,4.2,45.4,7.1,3.67,3.08,68.3,5.3,82.3,10,89,4.04,3.37,Yes
+EMP-0848,43,Male,Customer Support,Support Engineer,111200,2.2,38.0,2.7,5.0,5.0,90.7,4.3,34.9,3,38,4.46,5.0,No
+EMP-0849,27,Male,Engineering,DevOps Engineer,155000,2.3,46.1,4.4,2.79,4.31,50.4,5.5,40.6,5,73,3.71,2.87,Yes
+EMP-0850,28,Male,People & HR,Talent Specialist,103600,3.6,41.4,1.0,2.66,2.36,56.4,5.8,49.5,2,60,1.25,4.66,No
+EMP-0851,36,Female,Engineering,Software Engineer,158900,8.1,53.3,13.3,1.18,1.18,40.1,8.7,100.0,7,25,2.32,3.33,Yes
+EMP-0852,50,Male,Engineering,Senior Software Engineer,167400,3.0,52.4,14.4,3.16,2.1,57.3,8.3,79.7,1,52,3.77,4.74,No
+EMP-0853,22,Male,Product Management,Product Manager,154300,1.0,50.3,10.0,2.77,4.15,64.7,4.8,49.5,6,48,3.09,2.17,No
+EMP-0854,38,Male,Finance & Operations,Financial Analyst,120500,4.5,45.8,5.7,4.59,4.16,86.1,3.1,35.1,4,38,2.99,3.41,No
+EMP-0855,24,Male,Engineering,Software Engineer,129200,2.0,53.2,11.4,3.23,3.76,54.4,7.1,60.8,4,53,2.44,2.9,No
+EMP-0856,30,Prefer not to say,Cloud & Infrastructure,Cloud Architect,194300,3.3,47.9,9.3,4.62,3.48,87.1,4.9,45.3,6,55,4.17,3.37,No
+EMP-0857,33,Female,Customer Support,Support Engineer,106200,2.5,54.9,15.2,2.71,2.43,58.6,10.0,91.1,12,56,3.7,4.33,No
+EMP-0858,32,Female,Finance & Operations,FP&A Analyst,131300,7.6,40.9,0.4,3.2,3.45,82.4,4.2,38.6,2,42,3.89,3.55,No
+EMP-0859,31,Female,Security Research,Threat Researcher,192600,7.2,45.7,5.9,3.24,3.72,87.5,4.8,48.6,3,28,2.79,4.3,No
+EMP-0860,36,Female,Sales & GTM,Sales Engineer,141400,2.3,50.4,12.9,3.22,2.81,48.2,7.0,80.2,3,37,3.48,2.66,Yes
+EMP-0861,31,Male,Customer Support,Support Engineer,87500,4.0,39.8,0.0,4.1,3.86,78.8,4.8,18.7,3,40,2.18,2.53,No
+EMP-0862,24,Prefer not to say,Customer Support,Support Engineer,90700,3.0,46.5,5.7,3.84,4.69,86.3,5.3,30.1,3,11,3.2,3.26,No
+EMP-0863,42,Prefer not to say,Product Management,Product Manager,175000,5.2,38.6,2.7,2.86,3.66,46.5,5.1,50.1,1,44,1.26,3.22,Yes
+EMP-0864,42,Male,Sales & GTM,Regional Sales Manager,229400,5.5,52.5,13.2,2.91,3.4,50.2,8.0,63.8,2,39,2.0,3.09,Yes
+EMP-0865,42,Male,Engineering,Software Engineer,139600,2.0,50.9,12.6,2.76,1.7,51.2,5.8,62.0,3,16,3.1,2.41,Yes
+EMP-0866,23,Male,Finance & Operations,FP&A Analyst,102700,2.0,51.9,13.2,5.0,5.0,89.6,2.3,37.2,3,41,5.0,4.3,No
+EMP-0867,38,Non-Binary,Finance & Operations,Financial Analyst,121300,2.6,35.7,0.5,4.05,3.8,65.9,3.3,30.6,2,35,1.93,2.93,No
+EMP-0868,41,Female,Product Management,Product Manager,164700,2.6,38.0,0.0,4.17,4.7,79.5,4.3,9.3,2,78,2.35,4.5,No
+EMP-0869,27,Male,Engineering,Staff Engineer,235600,1.5,41.8,3.8,4.4,4.65,88.7,3.6,21.8,0,45,3.56,3.26,No
+EMP-0870,36,Male,Engineering,Software Engineer,159700,3.7,34.7,2.6,4.55,4.31,69.3,5.0,29.0,2,61,4.88,3.82,No
+EMP-0871,35,Female,Customer Support,Escalation Engineer,144600,8.7,38.8,2.4,4.47,4.88,72.5,3.8,25.5,2,42,3.49,3.69,No
+EMP-0872,51,Male,Engineering,Software Engineer,132400,5.1,44.1,2.7,3.38,4.65,74.4,6.1,45.5,4,8,3.97,2.52,No
+EMP-0873,51,Prefer not to say,People & HR,HR Business Partner,135400,3.9,39.8,2.8,3.03,3.62,70.8,5.4,50.0,3,54,3.21,3.57,No
+EMP-0874,22,Prefer not to say,Security Research,Security Analyst,148500,1.0,45.3,5.3,4.12,3.05,65.7,7.5,54.2,5,39,2.9,4.95,No
+EMP-0875,56,Male,Customer Support,Support Engineer,123100,8.5,52.4,11.7,3.33,2.89,74.3,5.8,43.5,1,37,3.38,3.42,No
+EMP-0876,28,Male,Finance & Operations,FP&A Analyst,146800,7.0,37.3,0.3,4.59,4.23,95.2,3.3,19.9,0,28,2.91,4.02,No
+EMP-0877,44,Female,Cloud & Infrastructure,Cloud Architect,160000,0.9,53.8,15.8,4.5,3.69,77.1,9.2,59.4,0,45,3.98,3.86,No
+EMP-0878,43,Female,Security Research,Threat Researcher,201500,6.9,43.6,5.1,3.72,3.96,56.4,6.0,46.1,0,60,1.96,3.5,No
+EMP-0879,27,Male,Sales & GTM,Account Executive,137300,5.7,49.5,9.7,3.68,3.27,78.2,7.3,64.4,5,57,4.09,3.41,No
+EMP-0880,40,Male,Sales & GTM,Regional Sales Manager,195100,2.3,49.6,11.6,5.0,3.48,96.7,4.8,48.4,9,69,3.36,3.73,No
+EMP-0881,35,Male,Cloud & Infrastructure,Platform Engineer,165500,5.7,58.5,19.3,2.73,1.0,46.2,10.0,100.0,5,72,3.18,3.92,Yes
+EMP-0882,40,Male,Sales & GTM,Account Executive,182400,8.7,44.3,3.9,2.21,3.02,50.2,4.9,49.0,4,2,1.93,2.01,No
+EMP-0883,37,Male,Finance & Operations,Operations Manager,148800,2.7,36.6,0.0,3.95,4.47,82.8,1.0,34.1,1,23,2.63,3.47,No
+EMP-0884,45,Male,Cloud & Infrastructure,SRE,210400,7.5,36.9,1.3,5.0,5.0,88.6,2.5,20.5,2,11,4.38,3.06,No
+EMP-0885,36,Female,Engineering,Software Engineer,127400,5.2,44.1,4.6,3.1,3.89,51.3,1.4,28.7,3,50,3.2,2.91,No
+EMP-0886,34,Female,Security Research,Security Analyst,144200,0.3,55.3,13.6,3.34,3.65,73.4,6.1,63.4,1,36,3.57,4.39,No
+EMP-0887,44,Female,Cloud & Infrastructure,Platform Engineer,145200,4.1,52.2,14.2,3.21,3.18,47.3,10.0,72.2,7,30,2.61,2.6,No
+EMP-0888,40,Female,Engineering,Software Engineer,124700,5.1,47.1,6.9,2.89,3.1,52.2,5.4,27.0,2,32,3.35,2.02,No
+EMP-0889,42,Male,Engineering,Senior Software Engineer,164400,3.4,43.6,6.9,3.53,3.32,52.6,3.7,37.0,2,51,2.21,3.95,No
+EMP-0890,30,Male,Customer Support,Support Engineer,106000,5.3,45.4,3.6,3.91,4.05,78.6,5.2,47.2,2,11,3.4,2.0,No
+EMP-0891,27,Female,Security Research,Security Analyst,146600,3.8,44.7,5.0,2.89,3.47,52.9,4.1,41.8,4,13,3.65,1.55,No
+EMP-0892,31,Male,People & HR,HR Business Partner,131700,10.0,33.7,0.0,3.4,5.0,80.1,3.7,23.1,6,45,3.77,3.97,No
+EMP-0893,30,Male,Security Research,Security Analyst,116400,3.2,46.5,5.4,2.22,2.59,63.2,5.1,46.0,3,61,2.56,3.39,Yes
+EMP-0894,42,Female,Engineering,DevOps Engineer,115100,2.3,46.9,6.7,3.76,3.64,76.5,6.1,26.8,3,43,3.08,3.67,No
+EMP-0895,44,Female,Customer Support,Escalation Engineer,158100,7.3,52.5,16.1,3.59,3.24,66.6,6.1,75.7,4,26,3.77,2.83,Yes
+EMP-0896,34,Female,Finance & Operations,Operations Manager,107200,3.5,36.1,0.8,2.6,4.15,61.9,7.0,46.1,5,1,3.29,2.03,No
+EMP-0897,47,Male,Security Research,Security Analyst,127700,4.0,46.2,5.5,2.18,3.14,55.1,6.7,53.9,3,51,3.09,2.21,No
+EMP-0898,47,Female,Engineering,Senior Software Engineer,147100,3.7,52.0,9.5,3.65,3.33,69.4,6.0,39.7,5,28,4.99,3.01,No
+EMP-0899,37,Female,Engineering,Staff Engineer,281700,7.0,50.7,8.4,4.05,3.53,53.5,6.2,66.9,2,17,2.57,2.11,No
+EMP-0900,29,Female,Sales & GTM,Account Executive,155700,1.8,33.6,0.0,3.86,4.29,78.0,2.6,29.9,2,15,4.25,3.52,No
+EMP-0901,48,Male,Cloud & Infrastructure,Platform Engineer,147200,7.5,48.8,8.3,2.39,2.27,53.6,6.0,53.0,3,16,2.38,2.81,No
+EMP-0902,35,Female,Security Research,Threat Researcher,177300,6.0,46.6,6.8,3.44,4.45,74.6,4.1,48.9,4,27,3.89,3.41,No
+EMP-0903,37,Male,Engineering,Staff Engineer,266400,12.5,55.6,12.3,3.21,3.04,74.6,9.9,72.1,9,37,3.98,3.26,No
+EMP-0904,33,Female,Cloud & Infrastructure,Cloud Architect,229700,4.8,48.1,8.5,4.07,3.93,77.2,5.3,38.6,2,24,2.93,3.59,No
+EMP-0905,28,Male,People & HR,HR Business Partner,132300,1.9,40.8,3.1,5.0,4.42,76.1,1.0,13.4,3,46,2.46,3.69,No
+EMP-0906,23,Male,Sales & GTM,Account Executive,171100,2.0,50.8,14.2,3.22,3.99,37.5,6.0,52.7,3,36,1.66,2.95,Yes
+EMP-0907,41,Male,Cloud & Infrastructure,Platform Engineer,176400,5.3,42.5,0.0,3.77,4.81,67.4,5.4,19.4,4,78,2.84,3.41,No
+EMP-0908,29,Female,Engineering,DevOps Engineer,183200,8.0,41.8,1.0,4.59,3.72,67.9,3.8,36.2,4,15,3.82,3.42,No
+EMP-0909,61,Male,Security Research,Security Analyst,139000,1.9,48.4,7.5,3.0,3.45,45.8,6.4,54.8,3,33,2.41,1.11,No
+EMP-0910,27,Male,Security Research,Threat Researcher,140000,1.2,41.3,2.1,3.24,3.71,70.3,6.3,53.0,1,47,3.41,3.82,No
+EMP-0911,25,Female,Customer Support,Escalation Engineer,137900,4.0,42.0,0.5,4.76,3.5,75.7,4.0,36.9,4,25,2.06,3.38,Yes
+EMP-0912,40,Female,Finance & Operations,FP&A Analyst,154500,12.9,48.4,11.9,3.02,2.07,78.1,7.6,76.9,4,45,3.27,3.61,No
+EMP-0913,48,Male,Finance & Operations,FP&A Analyst,121500,6.6,46.5,7.2,3.04,3.07,66.8,4.8,27.7,4,48,2.49,2.11,No
+EMP-0914,36,Male,People & HR,Talent Specialist,94300,6.9,44.9,5.3,3.8,4.1,91.5,5.2,30.5,2,41,3.43,2.95,No
+EMP-0915,40,Female,People & HR,HR Business Partner,135700,1.4,38.4,3.3,3.82,4.12,75.5,2.9,35.8,2,59,3.07,2.29,No
+EMP-0916,22,Female,People & HR,HR Business Partner,114100,1.0,37.0,0.6,4.52,3.4,91.2,3.3,16.0,0,10,2.48,3.91,No
+EMP-0917,30,Male,Engineering,Software Engineer,151700,9.0,42.5,3.8,2.38,2.7,47.9,6.6,63.0,1,21,2.81,1.95,Yes
+EMP-0918,27,Male,Engineering,Software Engineer,136200,5.3,35.6,0.0,3.99,5.0,62.7,4.5,13.8,0,61,2.58,2.43,No
+EMP-0919,22,Male,Security Research,Vulnerability Engineer,156600,1.0,36.9,0.0,3.84,4.39,67.2,3.8,31.4,2,58,2.21,3.72,No
+EMP-0920,36,Non-Binary,Sales & GTM,Sales Engineer,144800,4.3,52.4,12.0,3.85,2.45,66.5,6.7,77.2,4,47,4.25,2.7,No
+EMP-0921,22,Male,Engineering,Software Engineer,151600,1.0,40.5,4.8,3.13,4.28,54.0,6.8,58.8,4,57,3.07,2.43,Yes
+EMP-0922,25,Female,Product Management,Product Manager,148700,4.0,46.7,8.4,3.07,4.55,54.3,6.8,36.3,3,15,1.53,4.05,No
+EMP-0923,31,Male,Sales & GTM,Account Executive,147300,2.1,51.1,12.2,3.8,3.22,70.8,6.8,70.5,6,58,2.8,4.08,No
+EMP-0924,29,Female,Sales & GTM,Account Executive,162500,7.4,42.3,1.2,4.04,2.25,65.8,4.1,57.5,3,61,4.11,3.86,No
+EMP-0925,39,Female,Engineering,Software Engineer,143300,3.1,40.2,2.3,3.35,5.0,48.8,5.4,70.3,2,34,2.73,4.0,No
+EMP-0926,38,Female,Security Research,Threat Researcher,145000,5.6,48.6,6.9,4.27,2.32,65.7,6.4,55.4,16,82,4.6,3.05,No
+EMP-0927,43,Female,Engineering,Staff Engineer,283100,4.2,49.5,7.4,3.92,2.95,67.6,6.4,39.5,4,43,2.65,3.07,No
+EMP-0928,42,Male,Product Management,Product Manager,145400,3.0,47.3,6.9,3.23,2.74,55.2,6.0,57.7,5,3,3.83,2.68,No
+EMP-0929,45,Female,Sales & GTM,Regional Sales Manager,242300,13.8,41.6,5.5,3.8,3.58,69.4,5.3,59.3,3,47,4.21,3.24,No
+EMP-0930,35,Male,Customer Support,Support Engineer,108000,2.8,36.5,3.8,4.02,4.53,81.6,3.9,27.4,13,27,3.7,2.79,No
+EMP-0931,38,Male,Security Research,Threat Researcher,185400,4.5,41.3,1.1,3.15,2.38,61.0,7.3,71.6,3,58,2.16,2.87,Yes
+EMP-0932,40,Male,Security Research,Threat Researcher,178200,4.2,45.3,4.8,2.25,3.43,51.5,7.7,53.1,7,53,2.53,3.78,No
+EMP-0933,37,Male,Cloud & Infrastructure,SRE,180900,4.8,46.0,3.8,4.7,4.76,74.6,5.2,33.9,4,37,4.35,4.29,No
+EMP-0934,32,Male,Customer Support,Escalation Engineer,157800,11.0,42.0,2.7,3.54,3.24,65.9,7.3,25.8,3,67,2.63,3.5,No
+EMP-0935,33,Male,Customer Support,Technical Account Manager,138800,6.3,48.2,9.1,2.27,2.46,74.3,6.7,51.1,4,64,4.14,4.82,No
+EMP-0936,29,Female,Engineering,DevOps Engineer,142300,3.0,49.3,11.2,2.95,2.9,65.7,7.9,68.5,4,25,3.01,2.63,Yes
+EMP-0937,39,Male,People & HR,Talent Specialist,122600,10.6,61.0,23.1,2.53,1.49,51.5,10.0,92.1,6,30,3.62,1.54,No
+EMP-0938,35,Male,Engineering,Staff Engineer,257200,7.0,49.7,10.0,3.41,2.41,74.8,8.8,59.3,9,53,2.2,3.86,No
+EMP-0939,30,Female,Finance & Operations,Financial Analyst,123500,3.0,37.8,1.5,3.68,3.4,84.8,5.1,35.4,3,32,2.95,2.57,No
+EMP-0940,30,Female,Engineering,Staff Engineer,253100,9.0,43.1,2.5,3.5,4.16,60.5,5.6,46.5,3,34,2.63,2.95,No
+EMP-0941,26,Female,Security Research,Vulnerability Engineer,122600,1.4,46.3,7.8,2.17,3.93,65.7,8.6,63.7,3,34,3.52,1.69,Yes
+EMP-0942,44,Male,Product Management,Senior Product Manager,179900,1.8,52.5,12.2,1.88,2.08,48.1,6.7,71.3,4,20,3.48,2.46,No
+EMP-0943,36,Male,Engineering,Staff Engineer,179700,1.1,45.8,7.2,3.96,2.96,76.8,5.5,55.6,5,0,3.77,1.93,No
+EMP-0944,28,Female,Cloud & Infrastructure,Cloud Architect,181800,0.7,43.0,4.2,4.03,3.88,78.6,4.7,34.9,7,43,2.94,2.87,No
+EMP-0945,42,Male,Cloud & Infrastructure,SRE,208400,9.1,43.1,3.8,4.07,3.01,46.9,4.9,59.8,6,7,2.57,2.84,No
+EMP-0946,31,Male,Security Research,Threat Researcher,165100,4.9,52.5,14.5,3.11,2.86,58.0,4.9,45.5,1,26,3.49,3.33,No
+EMP-0947,24,Female,Customer Support,Escalation Engineer,114800,1.1,46.6,4.5,3.88,4.45,54.7,7.6,73.7,6,18,2.44,4.34,Yes
+EMP-0948,44,Male,Product Management,Product Manager,155900,4.1,45.1,3.9,3.43,3.94,58.2,3.0,41.4,4,18,4.32,3.85,No
+EMP-0949,31,Female,Finance & Operations,Financial Analyst,114400,7.7,37.5,0.1,2.75,3.56,70.3,3.6,30.5,0,41,3.37,1.79,No
+EMP-0950,32,Male,Security Research,Threat Researcher,159800,2.4,46.8,4.9,3.97,3.79,95.4,3.6,31.7,4,40,3.05,3.79,No
+EMP-0951,36,Non-Binary,Sales & GTM,Sales Engineer,172300,3.4,51.0,10.9,3.71,2.94,65.7,8.0,65.7,8,38,3.72,3.35,No
+EMP-0952,45,Female,Security Research,Threat Researcher,209000,14.2,42.3,2.3,4.98,3.89,88.3,3.6,34.1,4,19,3.27,3.0,No
+EMP-0953,36,Male,Security Research,Vulnerability Engineer,175800,3.6,43.7,6.5,3.24,3.71,73.1,4.3,59.1,1,31,1.92,3.23,No
+EMP-0954,26,Prefer not to say,Engineering,Staff Engineer,200200,1.2,61.3,22.1,2.07,1.99,51.1,10.0,83.0,3,48,2.47,3.43,Yes
+EMP-0955,40,Male,People & HR,Talent Specialist,109300,2.9,35.8,2.4,3.67,4.58,76.5,1.6,21.9,3,37,4.39,2.64,No
+EMP-0956,32,Prefer not to say,Finance & Operations,Operations Manager,130500,1.1,33.4,1.1,3.64,4.38,76.9,2.2,0.0,2,54,3.54,3.09,No
+EMP-0957,51,Male,Customer Support,Escalation Engineer,153800,6.7,38.5,0.0,5.0,5.0,86.5,4.3,25.2,4,62,1.89,4.28,No
+EMP-0958,35,Female,Sales & GTM,Sales Engineer,133900,2.1,46.5,7.3,3.93,4.41,75.7,6.6,62.9,2,34,3.63,2.63,No
+EMP-0959,22,Male,Cloud & Infrastructure,Cloud Architect,187900,1.0,41.0,2.8,4.49,4.57,82.4,3.1,9.3,4,7,2.88,2.34,No
+EMP-0960,38,Male,Sales & GTM,Account Executive,188200,15.0,45.9,8.5,3.27,3.37,70.5,4.9,32.1,2,28,2.59,3.02,No
+EMP-0961,51,Male,Sales & GTM,Regional Sales Manager,191700,1.6,39.8,0.4,3.17,3.33,59.1,4.8,45.4,4,35,2.36,2.26,No
+EMP-0962,48,Male,Cloud & Infrastructure,Platform Engineer,115700,1.4,46.2,4.0,3.99,4.69,54.4,5.3,49.6,3,21,4.21,1.73,No
+EMP-0963,51,Male,Engineering,Software Engineer,144300,1.8,40.9,0.0,2.61,3.94,62.1,6.7,56.0,4,23,1.7,2.95,Yes
+EMP-0964,27,Female,Engineering,Software Engineer,122700,6.0,38.7,0.0,3.81,3.81,68.9,2.5,4.9,2,49,2.66,4.52,No
+EMP-0965,43,Male,People & HR,HR Business Partner,148900,6.1,43.6,0.2,3.53,3.93,83.4,3.2,8.2,3,80,3.6,3.21,No
+EMP-0966,30,Female,Cloud & Infrastructure,Platform Engineer,133000,2.8,45.1,8.8,3.32,3.12,78.5,7.2,56.2,2,34,4.7,3.41,No
+EMP-0967,37,Male,People & HR,Talent Specialist,100600,2.6,38.5,1.6,3.44,5.0,58.8,5.4,19.5,3,32,3.97,1.38,Yes
+EMP-0968,25,Male,Engineering,Staff Engineer,218600,4.0,39.2,0.0,3.79,4.68,68.4,2.2,23.2,2,22,2.66,3.64,No
+EMP-0969,30,Male,Sales & GTM,Sales Engineer,173300,5.0,43.8,2.5,4.61,4.35,100.0,3.2,22.9,3,62,4.63,3.33,No
+EMP-0970,30,Male,Engineering,Staff Engineer,163900,3.8,34.8,2.3,3.47,4.01,63.7,4.8,35.5,2,52,2.22,2.66,No
+EMP-0971,43,Female,Security Research,Security Analyst,169300,6.2,49.9,8.6,3.34,2.74,51.6,6.0,75.8,1,55,3.56,3.4,No
+EMP-0972,42,Non-Binary,Engineering,Software Engineer,107000,1.7,41.6,0.5,3.12,2.74,77.0,3.4,41.9,1,64,3.79,3.4,No
+EMP-0973,38,Male,Engineering,Senior Software Engineer,162200,2.2,34.4,0.0,3.24,3.24,52.1,4.6,54.8,4,30,2.63,2.32,No
+EMP-0974,24,Female,Finance & Operations,Operations Manager,124800,3.0,43.4,4.2,3.28,3.48,50.4,6.5,58.4,8,38,4.06,3.54,No
+EMP-0975,33,Female,Security Research,Security Analyst,134700,5.3,43.8,5.5,3.72,3.0,78.5,3.9,40.2,1,74,2.89,4.3,No
+EMP-0976,29,Female,Sales & GTM,Sales Engineer,154800,4.3,45.4,8.0,4.14,3.86,65.2,7.7,50.3,5,50,3.92,3.05,No
+EMP-0977,43,Male,Cloud & Infrastructure,SRE,216800,14.7,46.2,8.6,2.3,3.64,52.8,5.6,55.3,5,1,1.8,2.31,No
+EMP-0978,45,Non-Binary,Cloud & Infrastructure,Platform Engineer,155200,7.2,38.9,0.6,5.0,4.32,74.6,4.1,32.3,1,48,3.64,3.07,No
+EMP-0979,44,Male,Sales & GTM,Account Executive,146300,2.9,62.2,24.5,2.78,2.44,63.8,10.0,87.1,7,36,2.98,4.0,Yes
+EMP-0980,29,Female,Engineering,Staff Engineer,163900,2.3,48.4,7.9,3.61,2.99,66.4,6.4,71.1,5,50,4.35,2.17,No
+EMP-0981,22,Male,People & HR,Talent Specialist,111800,1.0,39.6,0.0,3.61,4.25,53.5,2.6,14.8,2,50,3.46,3.76,No
+EMP-0982,22,Female,Product Management,Senior Product Manager,185800,1.0,46.1,5.6,4.54,3.82,82.8,5.8,41.0,4,10,4.47,2.65,Yes
+EMP-0983,47,Male,Customer Support,Support Engineer,119000,0.9,39.6,0.0,4.1,5.0,78.2,3.3,17.7,5,47,3.75,3.46,No
+EMP-0984,32,Female,Cloud & Infrastructure,SRE,183500,5.2,46.0,5.5,3.17,3.66,78.2,6.3,45.3,2,42,3.25,2.75,No
+EMP-0985,29,Male,Engineering,Software Engineer,141900,3.3,46.5,5.5,3.36,3.83,68.8,4.8,64.8,3,45,4.04,2.75,No
+EMP-0986,49,Male,Finance & Operations,FP&A Analyst,121400,4.9,33.8,0.0,3.94,3.43,90.7,4.4,26.6,0,57,4.14,4.59,No
+EMP-0987,46,Female,Security Research,Security Analyst,127600,1.3,41.2,2.9,3.86,3.51,66.0,2.6,24.5,3,59,3.73,2.01,No
+EMP-0988,36,Male,Engineering,Staff Engineer,240900,9.1,49.1,12.6,3.39,3.35,52.9,5.9,54.9,1,50,1.43,3.62,No
+EMP-0989,33,Prefer not to say,Security Research,Vulnerability Engineer,166900,10.8,45.0,2.7,3.53,2.12,70.6,4.1,46.3,1,49,2.49,4.68,No
+EMP-0990,34,Female,Product Management,Senior Product Manager,236400,6.7,38.6,0.0,4.52,5.0,86.0,2.6,11.8,1,63,4.58,3.84,No
+EMP-0991,37,Female,Sales & GTM,Regional Sales Manager,211600,12.2,41.6,0.9,3.14,4.24,76.4,2.4,16.3,3,71,2.26,1.95,No
+EMP-0992,49,Male,Customer Support,Escalation Engineer,139100,3.2,51.3,13.2,2.78,2.48,58.8,6.5,58.7,2,50,4.07,2.12,No
+EMP-0993,39,Female,Product Management,Senior Product Manager,183600,5.1,42.8,3.1,4.26,3.51,65.1,2.8,33.7,2,41,4.01,2.59,No
+EMP-0994,41,Female,Engineering,Senior Software Engineer,167600,6.8,40.6,0.0,4.15,5.0,63.7,5.8,46.1,2,49,2.76,3.37,Yes
+EMP-0995,45,Male,Finance & Operations,Financial Analyst,102900,5.5,36.8,1.8,4.22,4.98,82.3,2.0,22.8,2,46,1.77,3.45,No
+EMP-0996,26,Male,Cloud & Infrastructure,Platform Engineer,134700,3.5,41.3,3.5,3.44,3.83,63.7,2.9,33.5,3,36,2.88,2.13,No
+EMP-0997,42,Female,Sales & GTM,Sales Engineer,182500,3.8,46.3,6.9,4.25,4.0,78.2,5.4,32.6,0,72,5.0,2.48,No
+EMP-0998,33,Female,Engineering,Senior Software Engineer,180900,10.1,51.3,10.5,2.33,2.35,59.4,9.9,76.8,5,25,2.64,2.45,No
+EMP-0999,22,Male,People & HR,HR Business Partner,109600,1.0,36.3,1.1,2.61,4.35,56.6,3.0,21.2,3,59,2.82,3.09,No
+EMP-1000,22,Male,Security Research,Vulnerability Engineer,161200,1.0,57.0,17.2,2.71,1.55,39.8,9.5,72.6,8,48,2.48,5.0,Yes
